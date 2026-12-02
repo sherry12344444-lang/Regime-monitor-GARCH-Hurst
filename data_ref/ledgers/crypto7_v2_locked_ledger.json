@@ -1,0 +1,162 @@
+{
+  "version": "V2_Crypto_Locked_1d_90d_GJR_StickyHMM_BTCAnchor",
+  "coins": [
+    "BTC",
+    "ETH",
+    "TRB",
+    "BNB",
+    "XRP",
+    "SOL",
+    "PEPE"
+  ],
+  "fee_oneway": 0.0015,
+  "max_hold_days": 90,
+  "hard_stop": 0.12,
+  "cooldown_days": 4,
+  "causality_diffs": 0,
+  "portfolio_2022_2026": {
+    "days": 1631,
+    "cum_ret_pct": 149.09,
+    "cagr_pct": 22.66,
+    "ann_vol_pct": 18.96,
+    "sharpe": 1.172,
+    "max_dd_pct": -18.14
+  },
+  "portfolio_all7_2024_2026": {
+    "days": 936,
+    "cum_ret_pct": 27.09,
+    "cagr_pct": 9.8,
+    "ann_vol_pct": 14.75,
+    "sharpe": 0.707,
+    "max_dd_pct": -13.98
+  },
+  "ytd_2026_3500_pnl": -63.17,
+  "per_coin": {
+    "BTC": {
+      "rows": 3394,
+      "last_closed_date": "2026-12-01",
+      "last_close_usd": 59696.32,
+      "latest_signal_pos": 0.0,
+      "trades": 76,
+      "win_rate_pct": 43.4,
+      "common_2022_2026": {
+        "days": 1631,
+        "cum_ret_pct": 108.67,
+        "cagr_pct": 17.89,
+        "ann_vol_pct": 25.61,
+        "sharpe": 0.77,
+        "max_dd_pct": -25.14
+      },
+      "ytd_2026_500_end": 500.0,
+      "ytd_2026_500_pnl": 0.0
+    },
+    "ETH": {
+      "rows": 3394,
+      "last_closed_date": "2026-12-01",
+      "last_close_usd": 1663.52,
+      "latest_signal_pos": 0.0,
+      "trades": 54,
+      "win_rate_pct": 37.0,
+      "common_2022_2026": {
+        "days": 1631,
+        "cum_ret_pct": 74.95,
+        "cagr_pct": 13.33,
+        "ann_vol_pct": 28.23,
+        "sharpe": 0.583,
+        "max_dd_pct": -27.34
+      },
+      "ytd_2026_500_end": 500.0,
+      "ytd_2026_500_pnl": 0.0
+    },
+    "TRB": {
+      "rows": 2286,
+      "last_closed_date": "2026-12-01",
+      "last_close_usd": 12.89,
+      "latest_signal_pos": 0.0,
+      "trades": 29,
+      "win_rate_pct": 37.9,
+      "common_2022_2026": {
+        "days": 1631,
+        "cum_ret_pct": 151.78,
+        "cagr_pct": 22.95,
+        "ann_vol_pct": 48.03,
+        "sharpe": 0.646,
+        "max_dd_pct": -66.32
+      },
+      "ytd_2026_500_end": 436.83,
+      "ytd_2026_500_pnl": -63.17
+    },
+    "BNB": {
+      "rows": 3313,
+      "last_closed_date": "2026-12-01",
+      "last_close_usd": 565.92,
+      "latest_signal_pos": 0.0,
+      "trades": 63,
+      "win_rate_pct": 36.5,
+      "common_2022_2026": {
+        "days": 1631,
+        "cum_ret_pct": 103.94,
+        "cagr_pct": 17.29,
+        "ann_vol_pct": 26.86,
+        "sharpe": 0.726,
+        "max_dd_pct": -38.55
+      },
+      "ytd_2026_500_end": 500.0,
+      "ytd_2026_500_pnl": 0.0
+    },
+    "XRP": {
+      "rows": 3134,
+      "last_closed_date": "2026-12-01",
+      "last_close_usd": 0.9474,
+      "latest_signal_pos": 0.0,
+      "trades": 75,
+      "win_rate_pct": 38.7,
+      "common_2022_2026": {
+        "days": 1631,
+        "cum_ret_pct": -9.3,
+        "cagr_pct": -2.16,
+        "ann_vol_pct": 31.71,
+        "sharpe": 0.087,
+        "max_dd_pct": -74.83
+      },
+      "ytd_2026_500_end": 500.0,
+      "ytd_2026_500_pnl": 0.0
+    },
+    "SOL": {
+      "rows": 2304,
+      "last_closed_date": "2026-12-01",
+      "last_close_usd": 72.49,
+      "latest_signal_pos": 0.0,
+      "trades": 26,
+      "win_rate_pct": 30.8,
+      "common_2022_2026": {
+        "days": 1631,
+        "cum_ret_pct": 252.42,
+        "cagr_pct": 32.56,
+        "ann_vol_pct": 43.02,
+        "sharpe": 0.866,
+        "max_dd_pct": -44.04
+      },
+      "ytd_2026_500_end": 500.0,
+      "ytd_2026_500_pnl": 0.0
+    },
+    "PEPE": {
+      "rows": 1307,
+      "last_closed_date": "2026-12-01",
+      "last_close_usd": 3.46e-06,
+      "latest_signal_pos": 0.0,
+      "trades": 4,
+      "win_rate_pct": 75.0,
+      "common_2022_2026": {
+        "days": 942,
+        "cum_ret_pct": 68.25,
+        "cagr_pct": 22.33,
+        "ann_vol_pct": 21.02,
+        "sharpe": 1.056,
+        "max_dd_pct": -12.35
+      },
+      "ytd_2026_500_end": 500.0,
+      "ytd_2026_500_pnl": 0.0
+    }
+  }
+}
