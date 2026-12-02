@@ -1,0 +1,25 @@
+{
+  "version": "V2_Unified_Dual_Track",
+  "stocks": [
+    {"ticker": "RR.L", "name": "Rolls-Royce (LSE)", "currency": "GBp", "ref_csv": "data_ref/stocks/RR_L.csv"},
+    {"ticker": "BE", "name": "Bloom Energy", "currency": "USD", "ref_csv": "data_ref/stocks/BE.csv"},
+    {"ticker": "TSLA", "name": "Tesla", "currency": "USD", "ref_csv": "data_ref/stocks/TSLA.csv"},
+    {"ticker": "INTC", "name": "Intel", "currency": "USD", "ref_csv": "data_ref/stocks/INTC.csv"},
+    {"ticker": "ORCL", "name": "Oracle", "currency": "USD", "ref_csv": "data_ref/stocks/ORCL.csv"},
+    {"ticker": "JPM", "name": "JPMorgan Chase", "currency": "USD", "ref_csv": "data_ref/stocks/JPM.csv"},
+    {"ticker": "SHEL", "name": "Shell plc", "currency": "USD", "ref_csv": "data_ref/stocks/SHEL.csv"},
+    {"ticker": "GOOGL", "name": "Alphabet (Google)", "currency": "USD", "ref_csv": "data_ref/stocks/GOOGL.csv"},
+    {"ticker": "PLTR", "name": "Palantir Technologies", "currency": "USD", "ref_csv": "data_ref/stocks/PLTR.csv"},
+    {"ticker": "AMD", "name": "Advanced Micro Devices", "currency": "USD", "ref_csv": "data_ref/stocks/AMD.csv"},
+    {"ticker": "IBM", "name": "IBM", "currency": "USD", "ref_csv": "data_ref/stocks/IBM.csv"}
+  ],
+  "crypto": [
+    {"symbol": "BTC", "name": "Bitcoin (BTC/USDT)", "ref_csv": "data_ref/crypto_1d/BTC.csv"},
+    {"symbol": "ETH", "name": "Ethereum (ETH/USDT)", "ref_csv": "data_ref/crypto_1d/ETH.csv"},
+    {"symbol": "TRB", "name": "Tellor (TRB/USDT)", "ref_csv": "data_ref/crypto_1d/TRB.csv"},
+    {"symbol": "BNB", "name": "BNB (BNB/USDT)", "ref_csv": "data_ref/crypto_1d/BNB.csv"},
+    {"symbol": "XRP", "name": "XRP (XRP/USDT)", "ref_csv": "data_ref/crypto_1d/XRP.csv"},
+    {"symbol": "SOL", "name": "Solana (SOL/USDT)", "ref_csv": "data_ref/crypto_1d/SOL.csv"},
+    {"symbol": "PEPE", "name": "Pepe (PEPE/USDT)", "ref_csv": "data_ref/crypto_1d/PEPE.csv"}
+  ]
+}
