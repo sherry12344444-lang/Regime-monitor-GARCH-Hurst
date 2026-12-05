@@ -251,7 +251,7 @@ def main() -> None:
     _init_state()
     snap_path = _active_snapshot_path(st.session_state.data_mode)
     if not snap_path.exists():
-        st.error(f"Snapshot missing at {snap_path}. Run `v2_engine.py --build-ref` first.")
+        st.error(f"Snapshot missing at {snap_path}. Run `v3_cloud.py --build-ref` first.")
         st.stop()
 
     snap = load_snapshot_cached(str(snap_path), snap_path.stat().st_mtime)
@@ -267,7 +267,7 @@ def main() -> None:
     rec_map.update(st.session_state.extra_records)
 
     # Header & Master Status Pills
-    st.markdown("### Systematic Regime, GJR-GARCH & Campaign Monitor — **V2 (Dual-Track: Stocks + 24/7 Crypto)**")
+    st.markdown("### Systematic Regime, GJR-GARCH & Campaign Monitor — **V3 Cloud (Dual-Track: Stocks + 24/7 Crypto)**")
     btc_cls = "pill-green" if btc_tl["is_green"] else "pill-red"
     gbp_info = fx_rates["GBP"]
     fx_pill = (
