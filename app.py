@@ -14,7 +14,7 @@ import streamlit as st
 import v2_engine as eng
 
 st.set_page_config(
-    page_title="V2 Dual-Track Regime & GJR-GARCH Monitor",
+    page_title="V3 Dual-Track Regime & GJR-GARCH Monitor",
     page_icon="📈",
     layout="wide",
     initial_sidebar_state="collapsed",
