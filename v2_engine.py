@@ -8,6 +8,7 @@ Directly imports locked reference engines without duplicating math:
 from __future__ import annotations
 
 import argparse
+import base64
 import concurrent.futures
 import copy
 import io
@@ -1440,7 +1441,8 @@ def add_custom_stock_v2(ticker: str, fx_rates: dict[str, Any]) -> tuple[dict[str
         fx_payload = fetch_fx_rates(list(fx_rates.keys()) + [ccy])
         fx_rates = req_key(fx_payload, "rates")
 
-    wl_entry = {"ticker": tk, "name": nice_name, "currency": ccy, "ref_csv": str(live_csv)}
+    rel_csv = live_csv.relative_to(APP_DIR).as_posix()
+    wl_entry = {"ticker": tk, "name": nice_name, "currency": ccy, "ref_csv": rel_csv}
     record = analyze_stock_v2(tk, nice_name, ccy, df, fx_rates)
     return wl_entry, record
 
@@ -1457,9 +1459,77 @@ def add_custom_crypto_v2(symbol: str, use_live_cache: bool = False) -> tuple[dic
     live_csv = LIVE_CRYPTO_DIR / f"{sym}.csv"
     df.to_csv(live_csv, index=False)
 
-    wl_entry = {"symbol": sym, "name": f"{sym} ({sym}/USDT)", "ref_csv": str(live_csv)}
+    rel_csv = live_csv.relative_to(APP_DIR).as_posix()
+    wl_entry = {"symbol": sym, "name": f"{sym} ({sym}/USDT)", "ref_csv": rel_csv}
     recs, btc_tl, _ = analyze_crypto_panel_v2([wl_entry], use_live_cache=use_live_cache)
     return wl_entry, recs[0], btc_tl
+
+
+def persist_record_to_live_snapshot(rec: dict[str, Any], btc_tl: dict[str, Any] | None = None) -> Path:
+    """Save added stock/crypto record directly into cache/v2_live_snapshot.json so F5 reloads keep it."""
+    src = LIVE_SNAPSHOT_PATH if LIVE_SNAPSHOT_PATH.exists() else REF_SNAPSHOT_PATH
+    snap = json.loads(src.read_text(encoding="utf-8"))
+    key = "stocks" if rec["asset_type"] == "STOCK" else "crypto"
+    sym_u = rec["symbol"].upper()
+    snap[key] = [x for x in snap[key] if x["symbol"].upper() != sym_u] + [rec]
+    if btc_tl is not None:
+        snap["btc_traffic_light"] = btc_tl
+    snap["mode"] = "live"
+    snap["generated_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    LIVE_SNAPSHOT_PATH.write_text(json.dumps(snap, indent=2), encoding="utf-8")
+    return LIVE_SNAPSHOT_PATH
+
+
+def remove_record_from_live_snapshot(asset_type: str, sym: str) -> Path | None:
+    """Remove deleted stock/crypto from cache/v2_live_snapshot.json so F5 reloads stay clean."""
+    src = LIVE_SNAPSHOT_PATH if LIVE_SNAPSHOT_PATH.exists() else REF_SNAPSHOT_PATH
+    if not src.exists():
+        return None
+    snap = json.loads(src.read_text(encoding="utf-8"))
+    key = "stocks" if asset_type == "STOCK" else "crypto"
+    sym_u = sym.upper()
+    snap[key] = [x for x in snap[key] if x["symbol"].upper() != sym_u]
+    snap["mode"] = "live"
+    LIVE_SNAPSHOT_PATH.write_text(json.dumps(snap, indent=2), encoding="utf-8")
+    return LIVE_SNAPSHOT_PATH
+
+
+def sync_files_to_github(
+    rel_paths: list[str],
+    commit_msg: str,
+    gh_token: str | None,
+    gh_repo: str = "sherry12344444-lang/Regime-monitor-GARCH-Hurst",
+    branch: str = "main",
+) -> tuple[bool, str]:
+    """Commit updated files back to GitHub via Contents API when GITHUB_TOKEN is configured."""
+    if not gh_token or not gh_repo:
+        return False, "local_only"
+    headers = {
+        "Authorization": f"Bearer {gh_token}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    for rel in rel_paths:
+        fpath = APP_DIR / rel
+        if not fpath.exists():
+            continue
+        api_url = f"https://api.github.com/repos/{gh_repo}/contents/{rel}"
+        sha = None
+        r_get = requests.get(api_url, headers=headers, params={"ref": branch}, timeout=15)
+        if r_get.status_code == 200:
+            sha = r_get.json().get("sha")
+        body: dict[str, Any] = {
+            "message": f"{commit_msg} [skip ci]",
+            "content": base64.b64encode(fpath.read_bytes()).decode("ascii"),
+            "branch": branch,
+        }
+        if sha:
+            body["sha"] = sha
+        r_put = requests.put(api_url, headers=headers, json=body, timeout=25)
+        if r_put.status_code not in (200, 201):
+            return False, f"GitHub sync HTTP {r_put.status_code} on {rel}"
+    return True, "github_synced"
 
 
 def main() -> None:

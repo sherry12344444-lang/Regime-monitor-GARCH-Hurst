@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from typing import Any
 
@@ -14,7 +15,7 @@ import streamlit as st
 import v2_engine as eng
 
 st.set_page_config(
-    page_title="V3 Dual-Track Regime & GJR-GARCH Monitor",
+    page_title="V3 Cloud Dual-Track Regime & GJR-GARCH Monitor",
     page_icon="📈",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -60,13 +61,23 @@ def _active_snapshot_path(mode: str) -> Path:
     return eng.REF_SNAPSHOT_PATH
 
 
+def _get_gh_creds() -> tuple[str | None, str]:
+    token = os.environ.get("GITHUB_TOKEN")
+    repo = os.environ.get("GITHUB_REPO", "sherry12344444-lang/Regime-monitor-GARCH-Hurst")
+    try:
+        if not token and "GITHUB_TOKEN" in st.secrets:
+            token = str(st.secrets["GITHUB_TOKEN"]).strip()
+        if "GITHUB_REPO" in st.secrets:
+            repo = str(st.secrets["GITHUB_REPO"]).strip()
+    except Exception:
+        pass
+    return token, repo
+
+
 def _init_state() -> None:
     if "data_mode" not in st.session_state:
         st.session_state.data_mode = "live" if eng.LIVE_SNAPSHOT_PATH.exists() else "reference"
-    if "watchlist" not in st.session_state:
-        st.session_state.watchlist = eng.load_watchlist()
-    if "extra_records" not in st.session_state:
-        st.session_state.extra_records = {}  # (asset_type, symbol) -> record
+    st.session_state.watchlist = eng.load_watchlist()
     if "selected_key" not in st.session_state:
         st.session_state.selected_key = ("STOCK", "RR.L")
     if "flash_msg" not in st.session_state:
@@ -110,8 +121,19 @@ def _delete_asset(asset_type: str, sym: str) -> None:
     else:
         wl["crypto"] = [x for x in wl["crypto"] if x["symbol"].upper() != sym.upper()]
     eng.save_watchlist(wl)
+    eng.remove_record_from_live_snapshot(asset_type, sym)
+    st.session_state.data_mode = "live"
     st.session_state.watchlist = wl
-    st.session_state.flash_msg = ("info", f"Removed {sym} ({asset_type}) from watchlist_state.json.")
+    load_snapshot_cached.clear()
+    tok, repo = _get_gh_creds()
+    synced, _ = eng.sync_files_to_github(
+        ["watchlist_state.json", "cache/v2_live_snapshot.json"],
+        f"Remove {sym} from watchlist",
+        tok,
+        repo,
+    )
+    note = " & synced to GitHub" if synced else ""
+    st.session_state.flash_msg = ("info", f"Removed {sym} ({asset_type}) permanently{note}.")
 
 
 def _build_price_chart(rec: dict[str, Any], stock_horizon: str) -> go.Figure:
@@ -251,20 +273,19 @@ def main() -> None:
     _init_state()
     snap_path = _active_snapshot_path(st.session_state.data_mode)
     if not snap_path.exists():
-        st.error(f"Snapshot missing at {snap_path}. Run `v3_cloud.py --build-ref` first.")
+        st.error(f"Snapshot missing at {snap_path}. Run `v2_engine.py --build-ref` first.")
         st.stop()
 
     snap = load_snapshot_cached(str(snap_path), snap_path.stat().st_mtime)
     fx_rates = snap["fx"]["rates"]
     btc_tl = snap["btc_traffic_light"]
 
-    # Map cached snapshot records + any newly added session records
+    # Map cached snapshot records
     rec_map: dict[tuple[str, str], dict[str, Any]] = {}
     for r in snap["stocks"]:
         rec_map[("STOCK", r["symbol"].upper())] = r
     for r in snap["crypto"]:
         rec_map[("CRYPTO", r["symbol"].upper())] = r
-    rec_map.update(st.session_state.extra_records)
 
     # Header & Master Status Pills
     st.markdown("### Systematic Regime, GJR-GARCH & Campaign Monitor — **V3 Cloud (Dual-Track: Stocks + 24/7 Crypto)**")
@@ -336,8 +357,12 @@ def main() -> None:
         st.write("")
         if st.button("Reset Default List", use_container_width=True):
             st.session_state.watchlist = eng.reset_default_watchlist()
+            if eng.LIVE_SNAPSHOT_PATH.exists():
+                eng.LIVE_SNAPSHOT_PATH.unlink()
             st.session_state.data_mode = "reference"
-            st.session_state.extra_records = {}
+            load_snapshot_cached.clear()
+            tok, repo = _get_gh_creds()
+            eng.sync_files_to_github(["watchlist_state.json"], "Reset default watchlist", tok, repo)
             st.session_state.flash_msg = ("info", "Restored default 18-asset watchlist (11 Stocks + 7 Crypto).")
             st.rerun()
 
@@ -354,6 +379,7 @@ def main() -> None:
                 st.warning("Enter a ticker symbol first.")
             else:
                 wl = st.session_state.watchlist
+                tok, repo = _get_gh_creds()
                 try:
                     if add_kind.startswith("Stock"):
                         if any(x["ticker"].upper() == sym_clean for x in wl["stocks"]):
@@ -362,21 +388,39 @@ def main() -> None:
                             entry, rec = eng.add_custom_stock_v2(sym_clean, fx_rates)
                         wl["stocks"].append(entry)
                         eng.save_watchlist(wl)
-                        st.session_state.extra_records[("STOCK", rec["symbol"].upper())] = rec
+                        eng.persist_record_to_live_snapshot(rec)
+                        st.session_state.data_mode = "live"
+                        load_snapshot_cached.clear()
+                        synced, _ = eng.sync_files_to_github(
+                            ["watchlist_state.json", entry["ref_csv"], "cache/fx_rates.json", "cache/v2_live_snapshot.json"],
+                            f"Add stock {rec['symbol']}",
+                            tok,
+                            repo,
+                        )
                         st.session_state.selected_key = ("STOCK", rec["symbol"].upper())
-                        st.session_state.flash_msg = ("success", f"Added stock {rec['symbol']} ({rec['rows']} closed bars).")
+                        note = " (saved to GitHub)" if synced else " (saved to disk)"
+                        st.session_state.flash_msg = ("success", f"Added stock {rec['symbol']} ({rec['rows']} closed bars){note}.")
                         st.rerun()
                     else:
                         sym_c = sym_clean.replace("USDT", "").replace("-USD", "")
                         if any(x["symbol"].upper() == sym_c for x in wl["crypto"]):
                             raise ValueError(f"{sym_c} is already in your Crypto list.")
                         with st.spinner(f"Fetching {sym_c}USDT closed UTC bars from Binance Vision..."):
-                            entry, rec, _ = eng.add_custom_crypto_v2(sym_c, use_live_cache=(st.session_state.data_mode == "live"))
+                            entry, rec, btc_new = eng.add_custom_crypto_v2(sym_c, use_live_cache=(st.session_state.data_mode == "live"))
                         wl["crypto"].append(entry)
                         eng.save_watchlist(wl)
-                        st.session_state.extra_records[("CRYPTO", sym_c)] = rec
+                        eng.persist_record_to_live_snapshot(rec, btc_tl=btc_new)
+                        st.session_state.data_mode = "live"
+                        load_snapshot_cached.clear()
+                        synced, _ = eng.sync_files_to_github(
+                            ["watchlist_state.json", entry["ref_csv"], "cache/v2_live_snapshot.json"],
+                            f"Add crypto {sym_c}",
+                            tok,
+                            repo,
+                        )
                         st.session_state.selected_key = ("CRYPTO", sym_c)
-                        st.session_state.flash_msg = ("success", f"Added crypto {sym_c} ({rec['rows']} closed UTC bars).")
+                        note = " (saved to GitHub)" if synced else " (saved to disk)"
+                        st.session_state.flash_msg = ("success", f"Added crypto {sym_c} ({rec['rows']} closed UTC bars){note}.")
                         st.rerun()
                 except Exception as exc:
                     st.session_state.flash_msg = ("error", str(exc))
