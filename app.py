@@ -391,14 +391,14 @@ def main() -> None:
                         eng.persist_record_to_live_snapshot(rec)
                         st.session_state.data_mode = "live"
                         load_snapshot_cached.clear()
-                        synced, _ = eng.sync_files_to_github(
+                        synced, sync_msg = eng.sync_files_to_github(
                             ["watchlist_state.json", entry["ref_csv"], "cache/fx_rates.json", "cache/v2_live_snapshot.json"],
                             f"Add stock {rec['symbol']}",
                             tok,
                             repo,
                         )
                         st.session_state.selected_key = ("STOCK", rec["symbol"].upper())
-                        note = " (saved to GitHub)" if synced else " (saved to disk)"
+                        note = " (saved to GitHub)" if synced else f" (saved to disk — {sync_msg})"
                         st.session_state.flash_msg = ("success", f"Added stock {rec['symbol']} ({rec['rows']} closed bars){note}.")
                         st.rerun()
                     else:
@@ -412,14 +412,14 @@ def main() -> None:
                         eng.persist_record_to_live_snapshot(rec, btc_tl=btc_new)
                         st.session_state.data_mode = "live"
                         load_snapshot_cached.clear()
-                        synced, _ = eng.sync_files_to_github(
+                        synced, sync_msg = eng.sync_files_to_github(
                             ["watchlist_state.json", entry["ref_csv"], "cache/v2_live_snapshot.json"],
                             f"Add crypto {sym_c}",
                             tok,
                             repo,
                         )
                         st.session_state.selected_key = ("CRYPTO", sym_c)
-                        note = " (saved to GitHub)" if synced else " (saved to disk)"
+                        note = " (saved to GitHub)" if synced else f" (saved to disk — {sync_msg})"
                         st.session_state.flash_msg = ("success", f"Added crypto {sym_c} ({rec['rows']} closed UTC bars){note}.")
                         st.rerun()
                 except Exception as exc:

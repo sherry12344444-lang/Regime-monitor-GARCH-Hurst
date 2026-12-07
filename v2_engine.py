@@ -1516,19 +1516,22 @@ def sync_files_to_github(
             continue
         api_url = f"https://api.github.com/repos/{gh_repo}/contents/{rel}"
         sha = None
-        r_get = requests.get(api_url, headers=headers, params={"ref": branch}, timeout=15)
-        if r_get.status_code == 200:
-            sha = r_get.json().get("sha")
-        body: dict[str, Any] = {
-            "message": f"{commit_msg} [skip ci]",
-            "content": base64.b64encode(fpath.read_bytes()).decode("ascii"),
-            "branch": branch,
-        }
-        if sha:
-            body["sha"] = sha
-        r_put = requests.put(api_url, headers=headers, json=body, timeout=25)
-        if r_put.status_code not in (200, 201):
-            return False, f"GitHub sync HTTP {r_put.status_code} on {rel}"
+        try:
+            r_get = requests.get(api_url, headers=headers, params={"ref": branch}, timeout=20)
+            if r_get.status_code == 200:
+                sha = r_get.json().get("sha")
+            body: dict[str, Any] = {
+                "message": f"{commit_msg} [skip ci]",
+                "content": base64.b64encode(fpath.read_bytes()).decode("ascii"),
+                "branch": branch,
+            }
+            if sha:
+                body["sha"] = sha
+            r_put = requests.put(api_url, headers=headers, json=body, timeout=60)
+            if r_put.status_code not in (200, 201):
+                return False, f"GitHub sync HTTP {r_put.status_code} on {rel}"
+        except Exception as exc:
+            return False, f"GitHub sync error on {rel}: {exc}"
     return True, "github_synced"
 
 
