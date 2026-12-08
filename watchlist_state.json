@@ -66,6 +66,12 @@
       "name": "IBM",
       "currency": "USD",
       "ref_csv": "data_ref/stocks/IBM.csv"
+    },
+    {
+      "ticker": "MPC",
+      "name": "MPC",
+      "currency": "USD",
+      "ref_csv": "data_live_cache/stocks/MPC.csv"
     }
   ],
   "crypto": [
