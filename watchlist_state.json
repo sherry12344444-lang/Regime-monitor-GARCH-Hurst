@@ -78,6 +78,12 @@
       "name": "LLY",
       "currency": "USD",
       "ref_csv": "data_live_cache/stocks/LLY.csv"
+    },
+    {
+      "ticker": "WMT",
+      "name": "WMT",
+      "currency": "USD",
+      "ref_csv": "data_live_cache/stocks/WMT.csv"
     }
   ],
   "crypto": [
