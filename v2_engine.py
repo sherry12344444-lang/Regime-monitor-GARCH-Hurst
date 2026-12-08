@@ -169,6 +169,9 @@ def latest_closed_exchange_date(ticker: str, now_utc: datetime | None = None) ->
     if tk.endswith(".L"):
         tz = ZoneInfo("Europe/London")
         close_hm = (16, 35)
+    elif tk.endswith((".AS", ".MC", ".DE", ".PA", ".MI", ".ST", ".SW", ".CO", ".HE")):
+        tz = ZoneInfo("Europe/Paris")
+        close_hm = (17, 40)
     else:
         tz = ZoneInfo("America/New_York")
         close_hm = (16, 5)
@@ -344,7 +347,14 @@ def _extract_yf_ticker_df(raw: pd.DataFrame, ticker: str, single: bool) -> pd.Da
 
 def _fetch_stooq_fallback(ticker: str) -> pd.DataFrame:
     tk = ticker.strip().lower()
-    stooq_sym = f"{tk[:-2]}.uk" if tk.endswith(".l") else f"{tk}.us"
+    if tk.endswith(".l"):
+        stooq_sym = f"{tk[:-2]}.uk"
+    elif tk.endswith(".as"):
+        stooq_sym = f"{tk[:-3]}.nl"
+    elif tk.endswith(".mc"):
+        stooq_sym = f"{tk[:-3]}.es"
+    else:
+        stooq_sym = f"{tk}.us"
     url = f"https://stooq.com/q/d/l/?s={stooq_sym}&i=d"
     resp = requests.get(url, timeout=15)
     resp.raise_for_status()
@@ -383,7 +393,7 @@ def refresh_stocks_live_cache(stock_items: list[dict[str, Any]]) -> dict[str, st
         if not base_df.empty and base_df.index[-1].date() >= expected_dt:
             status_log[tk] = f"UP_TO_DATE ({expected_dt})"
         else:
-            start_dt = (base_df.index[-1].date() - timedelta(days=5)) if not base_df.empty else date(2013, 1, 1)
+            start_dt = (base_df.index[-1].date() - timedelta(days=5)) if not base_df.empty else date(2016, 1, 1)
             to_fetch[tk] = (base_df, start_dt)
 
     if not to_fetch:
@@ -1502,7 +1512,7 @@ def sync_files_to_github(
     gh_repo: str = "sherry12344444-lang/Regime-monitor-GARCH-Hurst",
     branch: str = "main",
 ) -> tuple[bool, str]:
-    """Commit updated files back to GitHub via Contents API when GITHUB_TOKEN is configured."""
+    """Commit all updated files in ONE atomic GitHub commit so Streamlit never restarts mid-sync."""
     if not gh_token or not gh_repo:
         return False, "local_only"
     headers = {
@@ -1510,28 +1520,54 @@ def sync_files_to_github(
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
     }
-    for rel in rel_paths:
-        fpath = APP_DIR / rel
-        if not fpath.exists():
-            continue
-        api_url = f"https://api.github.com/repos/{gh_repo}/contents/{rel}"
-        sha = None
-        try:
-            r_get = requests.get(api_url, headers=headers, params={"ref": branch}, timeout=20)
-            if r_get.status_code == 200:
-                sha = r_get.json().get("sha")
-            body: dict[str, Any] = {
-                "message": f"{commit_msg} [skip ci]",
-                "content": base64.b64encode(fpath.read_bytes()).decode("ascii"),
-                "branch": branch,
-            }
-            if sha:
-                body["sha"] = sha
-            r_put = requests.put(api_url, headers=headers, json=body, timeout=60)
-            if r_put.status_code not in (200, 201):
-                return False, f"GitHub sync HTTP {r_put.status_code} on {rel}"
-        except Exception as exc:
-            return False, f"GitHub sync error on {rel}: {exc}"
+    base = f"https://api.github.com/repos/{gh_repo}/git"
+    try:
+        r_ref = requests.get(f"{base}/ref/heads/{branch}", headers=headers, timeout=20)
+        if r_ref.status_code != 200:
+            return False, f"GitHub sync HTTP {r_ref.status_code} on ref"
+        head_sha = r_ref.json()["object"]["sha"]
+
+        r_cmt = requests.get(f"{base}/commits/{head_sha}", headers=headers, timeout=20)
+        if r_cmt.status_code != 200:
+            return False, f"GitHub sync HTTP {r_cmt.status_code} on commit"
+        base_tree = r_cmt.json()["tree"]["sha"]
+
+        tree_items = []
+        for rel in rel_paths:
+            fpath = APP_DIR / rel
+            if not fpath.exists():
+                continue
+            r_blob = requests.post(
+                f"{base}/blobs",
+                headers=headers,
+                json={"content": base64.b64encode(fpath.read_bytes()).decode("ascii"), "encoding": "base64"},
+                timeout=60,
+            )
+            if r_blob.status_code not in (200, 201):
+                return False, f"GitHub sync HTTP {r_blob.status_code} on blob {rel}"
+            tree_items.append({"path": rel, "mode": "100644", "type": "blob", "sha": r_blob.json()["sha"]})
+
+        if not tree_items:
+            return True, "github_synced"
+
+        r_tree = requests.post(f"{base}/trees", headers=headers, json={"base_tree": base_tree, "tree": tree_items}, timeout=30)
+        if r_tree.status_code not in (200, 201):
+            return False, f"GitHub sync HTTP {r_tree.status_code} on tree"
+
+        r_new = requests.post(
+            f"{base}/commits",
+            headers=headers,
+            json={"message": f"{commit_msg} [skip ci]", "tree": r_tree.json()["sha"], "parents": [head_sha]},
+            timeout=20,
+        )
+        if r_new.status_code not in (200, 201):
+            return False, f"GitHub sync HTTP {r_new.status_code} on commit"
+
+        r_upd = requests.patch(f"{base}/refs/heads/{branch}", headers=headers, json={"sha": r_new.json()["sha"]}, timeout=20)
+        if r_upd.status_code != 200:
+            return False, f"GitHub sync HTTP {r_upd.status_code} on ref update"
+    except Exception as exc:
+        return False, f"GitHub sync error: {exc}"
     return True, "github_synced"
 
 

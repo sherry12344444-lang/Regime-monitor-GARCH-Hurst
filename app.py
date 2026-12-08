@@ -84,6 +84,18 @@ def _init_state() -> None:
         st.session_state.flash_msg = None
 
 
+def _fmt_local(val: float | None, ccy: str) -> str:
+    if ccy in ("GBp", "GBX"):
+        return eng.fmt_price(val, "", "p")
+    if ccy == "GBP":
+        return eng.fmt_price(val, "£", "")
+    if ccy == "EUR":
+        return eng.fmt_price(val, "€", "")
+    if ccy in ("USD", "USDT"):
+        return eng.fmt_price(val, "$", "")
+    return eng.fmt_price(val, "", f" {ccy}")
+
+
 def _badge_cls(status: str) -> str:
     if status.startswith("BUY"):
         return "b-green"
@@ -212,7 +224,7 @@ def _build_price_chart(rec: dict[str, Any], stock_horizon: str) -> go.Figure:
         y=stop_val,
         line_dash="dot",
         line_color="#f43f5e",
-        annotation_text=f"-12% Stop ({eng.fmt_price(stop_val, '' if rec['currency']=='GBp' else '$', ' GBp' if rec['currency']=='GBp' else '')})",
+        annotation_text=f"-12% Stop ({_fmt_local(stop_val, rec['currency'])})",
         annotation_position="top left",
         annotation_font_color="#fda4af",
     )
@@ -291,10 +303,16 @@ def main() -> None:
     st.markdown("### Systematic Regime, GJR-GARCH & Campaign Monitor — **V3 Cloud (Dual-Track: Stocks + 24/7 Crypto)**")
     btc_cls = "pill-green" if btc_tl["is_green"] else "pill-red"
     gbp_info = fx_rates["GBP"]
+    fx_parts = []
+    if gbp_info["fx_ok"]:
+        fx_parts.append(f"GBP/USD = {gbp_info['usd_per_unit']:.4f} ({gbp_info['as_of_date']})")
+    if "EUR" in fx_rates and fx_rates["EUR"]["fx_ok"]:
+        eur_info = fx_rates["EUR"]
+        fx_parts.append(f"EUR/USD = {eur_info['usd_per_unit']:.4f} ({eur_info['as_of_date']})")
     fx_pill = (
-        f"<span class='pill pill-blue'>Live FX ({gbp_info['as_of_date']}): GBP/USD = {gbp_info['usd_per_unit']:.4f} (RR.L GBp = ${gbp_info['usd_per_unit']/100:.6f})</span>"
-        if gbp_info["fx_ok"]
-        else "<span class='pill pill-red'>FX WARNING: GBP/USD fetch failed (non-USD values unverified)</span>"
+        f"<span class='pill pill-blue'>Live FX: {' · '.join(fx_parts)}</span>"
+        if fx_parts and gbp_info["fx_ok"] and (("EUR" not in fx_rates) or fx_rates["EUR"]["fx_ok"])
+        else "<span class='pill pill-red'>FX WARNING: Live FX fetch incomplete (non-USD values unverified)</span>"
     )
     mode_lbl = "Live Refresh Cache" if snap["mode"] == "live" else "Cached Reference Mode (<=1e-9 Verified)"
     st.markdown(
@@ -506,10 +524,9 @@ def main() -> None:
                 f"<span class='badge {_badge_cls(lv['status'])}'>{lv['status']}</span><div class='row-sub'>{lv['reason']}</div>",
                 unsafe_allow_html=True,
             )
-            if r["currency"] == "GBp":
-                px_html = f"<strong>{eng.fmt_price(r['last_close_local'], '', ' GBp')}</strong><div class='row-sub'>{eng.fmt_price(r['last_close_usd'])} USD</div>"
-            elif not r["fx_ok"]:
-                px_html = f"<strong>{eng.fmt_price(r['last_close_local'], '', ' ' + r['currency'])}</strong><div class='row-sub' style='color:#fda4af;'>FX Unavailable</div>"
+            if r["currency"] not in ("USD", "USDT"):
+                usd_sub = f"{eng.fmt_price(r['last_close_usd'])} USD" if r["fx_ok"] else "<span style='color:#fda4af;'>FX Unavailable</span>"
+                px_html = f"<strong>{_fmt_local(r['last_close_local'], r['currency'])}</strong><div class='row-sub'>{usd_sub}</div>"
             else:
                 px_html = f"<strong>{eng.fmt_price(r['last_close_usd'])}</strong><div class='row-sub'>{r['last_date']}</div>"
             rc[2].markdown(px_html, unsafe_allow_html=True)
@@ -517,8 +534,8 @@ def main() -> None:
             stop_loc = lv["hard_stop_local"]
             stop_usd = (stop_loc * r["usd_per_local"]) if r["usd_per_local"] is not None else None
             stop_tag = "Live Stop" if lv["hard_stop_is_live_entry"] else "Ref -12%"
-            if r["currency"] == "GBp":
-                st_html = f"<strong>{eng.fmt_price(stop_loc, '', ' GBp')}</strong><div class='row-sub'>{stop_tag} ({eng.fmt_price(stop_usd)})</div>"
+            if r["currency"] not in ("USD", "USDT"):
+                st_html = f"<strong>{_fmt_local(stop_loc, r['currency'])}</strong><div class='row-sub'>{stop_tag} ({eng.fmt_price(stop_usd)})</div>"
             else:
                 st_html = f"<strong>{eng.fmt_price(stop_usd if stop_usd is not None else stop_loc)}</strong><div class='row-sub'>{stop_tag} (+{lv['distance_to_stop_pct']:.1f}%)</div>"
             if is_crypto:
@@ -604,8 +621,8 @@ def main() -> None:
                         "Entry Date": tr["entry_date"],
                         "Exit Date": tr["exit_date"],
                         "Days Held": tr["days_held"],
-                        "Entry Price": eng.fmt_price(tr["entry_px_local"], "" if rec["currency"] == "GBp" else "$", " GBp" if rec["currency"] == "GBp" else ""),
-                        "Exit / Last": eng.fmt_price(tr["exit_px_local"], "" if rec["currency"] == "GBp" else "$", " GBp" if rec["currency"] == "GBp" else ""),
+                        "Entry Price": _fmt_local(tr["entry_px_local"], rec["currency"]),
+                        "Exit / Last": _fmt_local(tr["exit_px_local"], rec["currency"]),
                         "Exit Reason": tr["exit_reason"],
                         "Net %": f"{tr['net_ret_pct']:+.2f}%",
                         f"PnL (${per_asset_usd:,.0f})": f"${tr['pnl_500_usd'] * scale:+,.2f}",
