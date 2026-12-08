@@ -121,11 +121,6 @@
       "symbol": "PEPE",
       "name": "Pepe (PEPE/USDT)",
       "ref_csv": "data_ref/crypto_1d/PEPE.csv"
-    },
-    {
-      "symbol": "ALGO",
-      "name": "ALGO (ALGO/USDT)",
-      "ref_csv": "data_live_cache/crypto_1d/ALGO.csv"
     }
   ]
 }
