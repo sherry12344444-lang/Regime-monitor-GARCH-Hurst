@@ -72,6 +72,12 @@
       "name": "MPC",
       "currency": "USD",
       "ref_csv": "data_live_cache/stocks/MPC.csv"
+    },
+    {
+      "ticker": "LLY",
+      "name": "LLY",
+      "currency": "USD",
+      "ref_csv": "data_live_cache/stocks/LLY.csv"
     }
   ],
   "crypto": [
