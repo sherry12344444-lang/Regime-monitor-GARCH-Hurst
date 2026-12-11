@@ -1,5 +1,5 @@
 {
-  "fetched_utc": "2026-12-10T14:41:15Z",
+  "fetched_utc": "2026-12-11T15:30:46Z",
   "rates": {
     "USD": {
       "usd_per_unit": 1.0,
@@ -8,21 +8,21 @@
       "fx_ok": true
     },
     "GBP": {
-      "usd_per_unit": 1.296277,
+      "usd_per_unit": 1.293142,
       "pair": "GBPUSD=X",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-11",
       "fx_ok": true
     },
     "GBp": {
-      "usd_per_unit": 0.012962769999999998,
+      "usd_per_unit": 0.01293142,
       "pair": "GBPUSD=X",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-11",
       "fx_ok": true
     },
     "GBX": {
-      "usd_per_unit": 0.012962769999999998,
+      "usd_per_unit": 0.01293142,
       "pair": "GBPUSD=X",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-11",
       "fx_ok": true
     }
   }
