@@ -62,12 +62,6 @@
       "ref_csv": "data_ref/stocks/AMD.csv"
     },
     {
-      "ticker": "IBM",
-      "name": "IBM",
-      "currency": "USD",
-      "ref_csv": "data_ref/stocks/IBM.csv"
-    },
-    {
       "ticker": "MPC",
       "name": "MPC",
       "currency": "USD",
