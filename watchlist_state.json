@@ -90,6 +90,12 @@
       "name": "Boyd Gaming Corporation",
       "currency": "USD",
       "ref_csv": "data_live_cache/stocks/BYD.csv"
+    },
+    {
+      "ticker": "PANW",
+      "name": "PANW",
+      "currency": "USD",
+      "ref_csv": "data_live_cache/stocks/PANW.csv"
     }
   ],
   "crypto": [
