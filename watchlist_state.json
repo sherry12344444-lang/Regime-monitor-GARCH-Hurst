@@ -84,6 +84,12 @@
       "name": "PANW",
       "currency": "USD",
       "ref_csv": "data_live_cache/stocks/PANW.csv"
+    },
+    {
+      "ticker": "NET",
+      "name": "NET",
+      "currency": "USD",
+      "ref_csv": "data_live_cache/stocks/NET.csv"
     }
   ],
   "crypto": [
