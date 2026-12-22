@@ -102,6 +102,12 @@
       "name": "APP",
       "currency": "USD",
       "ref_csv": "data_live_cache/stocks/APP.csv"
+    },
+    {
+      "ticker": "GD",
+      "name": "GD",
+      "currency": "USD",
+      "ref_csv": "data_live_cache/stocks/GD.csv"
     }
   ],
   "crypto": [
