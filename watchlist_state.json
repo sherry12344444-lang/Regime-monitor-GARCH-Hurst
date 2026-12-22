@@ -90,6 +90,12 @@
       "name": "NET",
       "currency": "USD",
       "ref_csv": "data_live_cache/stocks/NET.csv"
+    },
+    {
+      "ticker": "COR",
+      "name": "COR",
+      "currency": "USD",
+      "ref_csv": "data_live_cache/stocks/COR.csv"
     }
   ],
   "crypto": [
