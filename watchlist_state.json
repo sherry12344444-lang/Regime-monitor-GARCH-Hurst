@@ -96,6 +96,12 @@
       "name": "COR",
       "currency": "USD",
       "ref_csv": "data_live_cache/stocks/COR.csv"
+    },
+    {
+      "ticker": "APP",
+      "name": "APP",
+      "currency": "USD",
+      "ref_csv": "data_live_cache/stocks/APP.csv"
     }
   ],
   "crypto": [
