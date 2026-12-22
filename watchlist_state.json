@@ -102,6 +102,12 @@
       "name": "APP",
       "currency": "USD",
       "ref_csv": "data_live_cache/stocks/APP.csv"
+    },
+    {
+      "ticker": "META",
+      "name": "META",
+      "currency": "USD",
+      "ref_csv": "data_live_cache/stocks/META.csv"
     }
   ],
   "crypto": [
