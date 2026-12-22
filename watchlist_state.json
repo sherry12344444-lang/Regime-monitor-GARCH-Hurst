@@ -108,6 +108,12 @@
       "name": "GD",
       "currency": "USD",
       "ref_csv": "data_live_cache/stocks/GD.csv"
+    },
+    {
+      "ticker": "LDO.MI",
+      "name": "LDO.MI",
+      "currency": "EUR",
+      "ref_csv": "data_live_cache/stocks/LDO_MI.csv"
     }
   ],
   "crypto": [
