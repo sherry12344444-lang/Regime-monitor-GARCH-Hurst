@@ -86,12 +86,6 @@
       "ref_csv": "data_live_cache/stocks/WMT.csv"
     },
     {
-      "ticker": "BYD",
-      "name": "Boyd Gaming Corporation",
-      "currency": "USD",
-      "ref_csv": "data_live_cache/stocks/BYD.csv"
-    },
-    {
       "ticker": "PANW",
       "name": "PANW",
       "currency": "USD",
