@@ -8,12 +8,6 @@
       "ref_csv": "data_ref/stocks/RR_L.csv"
     },
     {
-      "ticker": "BE",
-      "name": "Bloom Energy",
-      "currency": "USD",
-      "ref_csv": "data_ref/stocks/BE.csv"
-    },
-    {
       "ticker": "TSLA",
       "name": "Tesla",
       "currency": "USD",
