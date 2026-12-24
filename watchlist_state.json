@@ -20,12 +20,6 @@
       "ref_csv": "data_ref/stocks/INTC.csv"
     },
     {
-      "ticker": "JPM",
-      "name": "JPMorgan Chase",
-      "currency": "USD",
-      "ref_csv": "data_ref/stocks/JPM.csv"
-    },
-    {
       "ticker": "SHEL",
       "name": "Shell plc",
       "currency": "USD",
