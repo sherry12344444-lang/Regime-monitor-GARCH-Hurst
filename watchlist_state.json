@@ -96,12 +96,6 @@
       "name": "LDO.MI",
       "currency": "EUR",
       "ref_csv": "data_live_cache/stocks/LDO_MI.csv"
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic, PBC",
-      "currency": "USD",
-      "ref_csv": "data_live_cache/stocks/ANT.csv"
     }
   ],
   "crypto": [
