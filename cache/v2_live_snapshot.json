@@ -1,10 +1,10 @@
 {
   "version": "V2_Unified_Dual_Track",
   "mode": "live",
-  "generated_utc": "2026-12-30T07:01:08Z",
-  "build_sec": 257.39,
+  "generated_utc": "2026-12-31T07:04:35Z",
+  "build_sec": 340.29,
   "fx": {
-    "fetched_utc": "2026-12-30T06:56:56Z",
+    "fetched_utc": "2026-12-31T06:59:04Z",
     "rates": {
       "USD": {
         "usd_per_unit": 1.0,
@@ -13,27 +13,27 @@
         "fx_ok": true
       },
       "EUR": {
-        "usd_per_unit": 1.062361,
+        "usd_per_unit": 1.059098,
         "pair": "EURUSD=X",
-        "as_of_date": "2026-12-30",
+        "as_of_date": "2026-12-31",
         "fx_ok": true
       },
       "GBP": {
-        "usd_per_unit": 1.272572,
+        "usd_per_unit": 1.269664,
         "pair": "GBPUSD=X",
-        "as_of_date": "2026-12-30",
+        "as_of_date": "2026-12-31",
         "fx_ok": true
       },
       "GBp": {
-        "usd_per_unit": 0.012725720000000001,
+        "usd_per_unit": 0.012696639999999999,
         "pair": "GBPUSD=X",
-        "as_of_date": "2026-12-30",
+        "as_of_date": "2026-12-31",
         "fx_ok": true
       },
       "GBX": {
-        "usd_per_unit": 0.012725720000000001,
+        "usd_per_unit": 0.012696639999999999,
         "pair": "GBPUSD=X",
-        "as_of_date": "2026-12-30",
+        "as_of_date": "2026-12-31",
         "fx_ok": true
       }
     }
@@ -41,27 +41,27 @@
   "btc_traffic_light": {
     "is_green": false,
     "label": "RED / CAUTION (Bear / Cash Shield)",
-    "btc_date": "2026-12-29",
-    "btc_close_usd": 48074.98,
-    "btc_sma150_usd": 69830.74519999999,
-    "btc_drift_90d_pct": -42.51,
-    "btc_hmm_p_bear_pct": 12.9,
+    "btc_date": "2026-12-30",
+    "btc_close_usd": 49999.98,
+    "btc_sma150_usd": 69740.2784,
+    "btc_drift_90d_pct": -41.09,
+    "btc_hmm_p_bear_pct": 21.4,
     "btc_crash_override": false
   },
   "crypto_portfolio": {
     "portfolio_2022_2026": {
-      "days": 1659,
+      "days": 1660,
       "cum_ret_pct": 149.09,
-      "cagr_pct": 22.24,
-      "ann_vol_pct": 18.8,
-      "sharpe": 1.162,
+      "cagr_pct": 22.22,
+      "ann_vol_pct": 18.79,
+      "sharpe": 1.161,
       "max_dd_pct": -18.14
     },
     "portfolio_all7_2024_2026": {
-      "days": 964,
+      "days": 965,
       "cum_ret_pct": 27.09,
-      "cagr_pct": 9.5,
-      "ann_vol_pct": 14.53,
+      "cagr_pct": 9.49,
+      "ann_vol_pct": 14.52,
       "sharpe": 0.697,
       "max_dd_pct": -13.98
     },
@@ -70,30 +70,30 @@
   "refresh_notes": {
     "stocks": {
       "RR.L": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "TSLA": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "INTC": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "SHEL": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "GOOGL": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "PLTR": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "AMD": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "MPC": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "LLY": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "WMT": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "PANW": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "NET": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "COR": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "APP": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "GD": "UPDATED (yfinance_batch, last=2026-12-29)",
-      "LDO.MI": "UPDATED (yfinance_batch, last=2026-12-28)"
+      "TSLA": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "INTC": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "SHEL": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "GOOGL": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "PLTR": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "AMD": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "MPC": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "LLY": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "WMT": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "PANW": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "NET": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "COR": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "APP": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "GD": "UPDATED (yfinance_batch, last=2026-12-30)",
+      "LDO.MI": "UPDATED (yfinance_batch, last=2026-12-29)"
     },
     "crypto": {
-      "BTC": "UPDATED (+1d, last=2026-12-29)",
-      "ETH": "UPDATED (+1d, last=2026-12-29)",
-      "TRB": "UPDATED (+1d, last=2026-12-29)",
-      "BNB": "UPDATED (+1d, last=2026-12-29)",
-      "XRP": "UPDATED (+1d, last=2026-12-29)",
-      "SOL": "UPDATED (+1d, last=2026-12-29)",
-      "PEPE": "UPDATED (+1d, last=2026-12-29)"
+      "BTC": "UPDATED (+1d, last=2026-12-30)",
+      "ETH": "UPDATED (+1d, last=2026-12-30)",
+      "TRB": "UPDATED (+1d, last=2026-12-30)",
+      "BNB": "UPDATED (+1d, last=2026-12-30)",
+      "XRP": "UPDATED (+1d, last=2026-12-30)",
+      "SOL": "UPDATED (+1d, last=2026-12-30)",
+      "PEPE": "UPDATED (+1d, last=2026-12-30)"
     }
   },
   "stocks": [
@@ -103,12 +103,12 @@
       "name": "Rolls-Royce (LSE)",
       "currency": "GBp",
       "fx_ok": true,
-      "usd_per_local": 0.012725720000000001,
+      "usd_per_local": 0.012696639999999999,
       "rows": 3535,
       "first_date": "2013-01-02",
       "last_date": "2026-12-29",
       "last_close_local": 1502.2,
-      "last_close_usd": 19.1166,
+      "last_close_usd": 19.0729,
       "insufficient_history": false,
       "wf_start": "2014-12-30",
       "wf_end": "2026-12-29",
@@ -6735,28 +6735,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 384.24,
-      "last_close_usd": 384.24,
+      "last_date": "2026-12-30",
+      "last_close_local": 387.54,
+      "last_close_usd": 387.54,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 427.2,
-          "ytd_2026_500_pnl": -72.8,
+          "ytd_2026_500_end": 430.87,
+          "ytd_2026_500_pnl": -69.13,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 2488.84,
-            "cagr_pct": 31.25,
-            "ann_vol_pct": 57.03,
-            "sharpe": 0.761,
+            "days": 3016,
+            "cum_ret_pct": 2511.07,
+            "cagr_pct": 31.34,
+            "ann_vol_pct": 57.02,
+            "sharpe": 0.762,
             "max_dd_pct": -73.63
           }
         },
@@ -6767,10 +6767,10 @@
           "ytd_2026_500_end": 384.5,
           "ytd_2026_500_pnl": -115.5,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 455.91,
-            "cagr_pct": 15.42,
-            "ann_vol_pct": 37.31,
+            "cagr_pct": 15.41,
+            "ann_vol_pct": 37.3,
             "sharpe": 0.57,
             "max_dd_pct": -60.63
           }
@@ -6782,10 +6782,10 @@
           "ytd_2026_500_end": 384.5,
           "ytd_2026_500_pnl": -115.5,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 320.96,
-            "cagr_pct": 12.77,
-            "ann_vol_pct": 33.85,
+            "cagr_pct": 12.76,
+            "ann_vol_pct": 33.84,
             "sharpe": 0.523,
             "max_dd_pct": -62.17
           }
@@ -6797,10 +6797,10 @@
           "ytd_2026_500_end": 384.5,
           "ytd_2026_500_pnl": -115.5,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 370.36,
-            "cagr_pct": 13.82,
-            "ann_vol_pct": 34.84,
+            "cagr_pct": 13.81,
+            "ann_vol_pct": 34.83,
             "sharpe": 0.545,
             "max_dd_pct": -56.28
           }
@@ -6816,7 +6816,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 338.1312,
+          "hard_stop_local": 341.0352,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -7238,7 +7238,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 338.1312,
+          "hard_stop_local": 341.0352,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -7588,32 +7588,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 378.8369,
-        "pct_vs_sma": 1.43,
-        "drift_short_pct": -8.64,
-        "drift_long_pct": -16.88,
+        "sma_struct": 378.7968,
+        "pct_vs_sma": 2.31,
+        "drift_short_pct": -8.88,
+        "drift_long_pct": -14.66,
         "adf_p": 0.0,
-        "levene_p": 0.00115,
-        "mad_ratio": 0.763,
-        "vol_ratio": 1.15,
+        "levene_p": 0.0009,
+        "mad_ratio": 0.761,
+        "vol_ratio": 1.153,
         "filter0_ok": false,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 56.73,
-        "gjr_vol_z": 0.79,
-        "up_semi_pct": 27.95,
+        "gjr_ann_vol_pct": 55.93,
+        "gjr_vol_z": 0.685,
+        "up_semi_pct": 25.56,
         "dn_semi_pct": 43.27,
-        "hmm_p_bear": 0.085,
-        "bocpd_break_prob": 0.068,
+        "hmm_p_bear": 0.063,
+        "bocpd_break_prob": 0.054,
         "hurst_diag": {
-          "h_dfa2": 0.466,
-          "r2_dfa2": 0.9898,
-          "h_ksta": 0.541,
-          "label": "Choppy / Mean-Rev"
+          "h_dfa2": 0.479,
+          "r2_dfa2": 0.9926,
+          "h_ksta": 0.483,
+          "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -8368,10 +8367,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          252.54,
           256.61,
           261.44,
           253.18,
@@ -9126,10 +9125,10 @@
           394.02,
           393.52,
           385.83,
-          384.24
+          384.24,
+          387.54
         ],
         "sma_struct": [
-          227.7077,
           228.1236,
           228.5584,
           228.908,
@@ -9884,10 +9883,10 @@
           378.9891,
           378.9176,
           378.8717,
-          378.8369
+          378.8369,
+          378.7968
         ],
         "up_semi_pct": [
-          27.11,
           27.61,
           28.34,
           23.88,
@@ -10642,10 +10641,10 @@
           33.05,
           33.05,
           33.05,
-          27.95
+          27.95,
+          25.56
         ],
         "dn_semi_pct": [
-          18.05,
           18.05,
           18.05,
           21.2,
@@ -11400,10 +11399,10 @@
           42.91,
           42.9,
           43.25,
+          43.27,
           43.27
         ],
         "gjr_vol_z": [
-          -1.439,
           -1.51,
           -1.561,
           -1.411,
@@ -12158,7 +12157,8 @@
           1.087,
           0.971,
           0.9,
-          0.79
+          0.79,
+          0.685
         ],
         "pos_84": [
           0.0,
@@ -12295,7 +12295,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -12880,6 +12879,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -13053,7 +13053,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -13638,6 +13637,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -13685,42 +13685,42 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 57.5,
-      "last_close_usd": 57.5,
+      "last_date": "2026-12-30",
+      "last_close_local": 56.57,
+      "last_close_usd": 56.57,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 779.13,
-          "ytd_2026_500_pnl": 279.13,
+          "ytd_2026_500_end": 766.53,
+          "ytd_2026_500_pnl": 266.53,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 106.31,
-            "cagr_pct": 6.24,
-            "ann_vol_pct": 45.17,
-            "sharpe": 0.361,
+            "days": 3016,
+            "cum_ret_pct": 102.97,
+            "cagr_pct": 6.09,
+            "ann_vol_pct": 45.16,
+            "sharpe": 0.358,
             "max_dd_pct": -70.8
           }
         },
         "1_NoGJR_6m_126d_Stop12": {
-          "exposure_pct": 28.5,
+          "exposure_pct": 28.4,
           "trades": 28,
           "win_rate_pct": 25.0,
           "ytd_2026_500_end": 930.44,
           "ytd_2026_500_pnl": 430.44,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": -8.4,
             "cagr_pct": -0.73,
-            "ann_vol_pct": 24.68,
+            "ann_vol_pct": 24.67,
             "sharpe": 0.093,
             "max_dd_pct": -68.58
           }
@@ -13732,7 +13732,7 @@
           "ytd_2026_500_end": 753.08,
           "ytd_2026_500_pnl": 253.08,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": -11.95,
             "cagr_pct": -1.06,
             "ann_vol_pct": 23.25,
@@ -13747,7 +13747,7 @@
           "ytd_2026_500_end": 880.49,
           "ytd_2026_500_pnl": 380.49,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": -1.47,
             "cagr_pct": -0.12,
             "ann_vol_pct": 23.95,
@@ -13766,7 +13766,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 50.6,
+          "hard_stop_local": 49.7816,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -14144,7 +14144,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 50.6,
+          "hard_stop_local": 49.7816,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -14494,32 +14494,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 88.9309,
-        "pct_vs_sma": -35.34,
-        "drift_short_pct": -58.82,
-        "drift_long_pct": 181.86,
+        "sma_struct": 88.985,
+        "pct_vs_sma": -36.43,
+        "drift_short_pct": -55.46,
+        "drift_long_pct": 176.76,
         "adf_p": 0.0,
         "levene_p": 2e-05,
         "mad_ratio": 1.534,
-        "vol_ratio": 1.151,
+        "vol_ratio": 1.146,
         "filter0_ok": false,
         "filter1_ok": false,
-        "gjr_ann_vol_pct": 81.69,
-        "gjr_vol_z": 0.103,
-        "up_semi_pct": 47.23,
-        "dn_semi_pct": 49.23,
-        "hmm_p_bear": 0.42,
-        "bocpd_break_prob": 0.064,
+        "gjr_ann_vol_pct": 80.84,
+        "gjr_vol_z": 0.023,
+        "up_semi_pct": 46.0,
+        "dn_semi_pct": 49.56,
+        "hmm_p_bear": 0.545,
+        "bocpd_break_prob": 0.066,
         "hurst_diag": {
-          "h_dfa2": 0.571,
-          "r2_dfa2": 0.9846,
-          "h_ksta": 0.531,
-          "label": "Smooth Trend"
+          "h_dfa2": 0.549,
+          "r2_dfa2": 0.9845,
+          "h_ksta": 0.578,
+          "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -15274,10 +15273,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          47.3656,
           49.8326,
           50.0892,
           49.7241,
@@ -16032,10 +16031,10 @@
           58.0,
           57.07,
           58.44,
-          57.5
+          57.5,
+          56.57
         ],
         "sma_struct": [
-          34.2099,
           34.3263,
           34.4452,
           34.5571,
@@ -16790,10 +16789,10 @@
           88.7609,
           88.8063,
           88.8723,
-          88.9309
+          88.9309,
+          88.985
         ],
         "up_semi_pct": [
-          24.79,
           30.31,
           30.35,
           30.33,
@@ -17548,10 +17547,10 @@
           49.92,
           49.92,
           50.59,
-          47.23
+          47.23,
+          46.0
         ],
         "dn_semi_pct": [
-          17.33,
           17.33,
           17.33,
           17.51,
@@ -18306,10 +18305,10 @@
           56.85,
           48.96,
           48.91,
-          49.23
+          49.23,
+          49.56
         ],
         "gjr_vol_z": [
-          -0.159,
           0.881,
           0.632,
           0.392,
@@ -19064,14 +19063,14 @@
           0.316,
           0.239,
           0.181,
-          0.103
+          0.103,
+          0.023
         ],
         "pos_84": [
           1.0,
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -19722,6 +19721,7 @@
           0.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -19829,7 +19829,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -20480,6 +20479,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -20591,28 +20591,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 99.25,
-      "last_close_usd": 99.25,
+      "last_date": "2026-12-30",
+      "last_close_local": 98.8,
+      "last_close_usd": 98.8,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 699.42,
-          "ytd_2026_500_pnl": 199.42,
+          "ytd_2026_500_end": 696.25,
+          "ytd_2026_500_pnl": 196.25,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 168.78,
-            "cagr_pct": 8.62,
-            "ann_vol_pct": 29.76,
-            "sharpe": 0.428,
+            "days": 3016,
+            "cum_ret_pct": 167.56,
+            "cagr_pct": 8.57,
+            "ann_vol_pct": 29.75,
+            "sharpe": 0.426,
             "max_dd_pct": -67.24
           }
         },
@@ -20620,14 +20620,14 @@
           "exposure_pct": 43.5,
           "trades": 28,
           "win_rate_pct": 50.0,
-          "ytd_2026_500_end": 601.4,
-          "ytd_2026_500_pnl": 101.4,
+          "ytd_2026_500_end": 598.68,
+          "ytd_2026_500_pnl": 98.68,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 76.7,
-            "cagr_pct": 4.87,
+            "days": 3016,
+            "cum_ret_pct": 75.9,
+            "cagr_pct": 4.83,
             "ann_vol_pct": 14.82,
-            "sharpe": 0.395,
+            "sharpe": 0.393,
             "max_dd_pct": -27.6
           }
         },
@@ -20635,14 +20635,14 @@
           "exposure_pct": 41.2,
           "trades": 36,
           "win_rate_pct": 47.2,
-          "ytd_2026_500_end": 572.85,
-          "ytd_2026_500_pnl": 72.85,
+          "ytd_2026_500_end": 570.25,
+          "ytd_2026_500_pnl": 70.25,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 94.14,
-            "cagr_pct": 5.7,
+            "days": 3016,
+            "cum_ret_pct": 93.26,
+            "cagr_pct": 5.66,
             "ann_vol_pct": 13.85,
-            "sharpe": 0.47,
+            "sharpe": 0.467,
             "max_dd_pct": -21.83
           }
         },
@@ -20650,14 +20650,14 @@
           "exposure_pct": 41.8,
           "trades": 32,
           "win_rate_pct": 50.0,
-          "ytd_2026_500_end": 576.83,
-          "ytd_2026_500_pnl": 76.83,
+          "ytd_2026_500_end": 574.21,
+          "ytd_2026_500_pnl": 74.21,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 88.97,
-            "cagr_pct": 5.46,
+            "days": 3016,
+            "cum_ret_pct": 88.11,
+            "cagr_pct": 5.42,
             "ann_vol_pct": 14.0,
-            "sharpe": 0.45,
+            "sharpe": 0.447,
             "max_dd_pct": -23.07
           }
         }
@@ -20666,25 +20666,25 @@
         "84": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 7/84)",
-          "days_held": 7,
+          "reason": "Trend + Calm Vol (Day 8/84)",
+          "days_held": 8,
           "max_hold": 84,
           "cooldown_left": 0,
           "entry_date": "2026-12-18",
           "entry_price_local": 93.62,
           "hard_stop_local": 82.3856,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 20.47,
+          "distance_to_stop_pct": 19.92,
           "trades_history": [
             {
               "entry_date": "2026-12-18",
               "exit_date": "OPEN",
-              "days_held": 7,
+              "days_held": 8,
               "entry_px_local": 93.62,
-              "exit_px_local": 99.25,
+              "exit_px_local": 98.8,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 4.46,
-              "pnl_500_usd": 22.29,
+              "net_ret_pct": 3.98,
+              "pnl_500_usd": 19.92,
               "is_open": true
             },
             {
@@ -21077,25 +21077,25 @@
         "126": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 7/126)",
-          "days_held": 7,
+          "reason": "Trend + Calm Vol (Day 8/126)",
+          "days_held": 8,
           "max_hold": 126,
           "cooldown_left": 0,
           "entry_date": "2026-12-18",
           "entry_price_local": 93.62,
           "hard_stop_local": 82.3856,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 20.47,
+          "distance_to_stop_pct": 19.92,
           "trades_history": [
             {
               "entry_date": "2026-12-18",
               "exit_date": "OPEN",
-              "days_held": 7,
+              "days_held": 8,
               "entry_px_local": 93.62,
-              "exit_px_local": 99.25,
+              "exit_px_local": 98.8,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 4.46,
-              "pnl_500_usd": 22.29,
+              "net_ret_pct": 3.98,
+              "pnl_500_usd": 19.92,
               "is_open": true
             },
             {
@@ -21444,32 +21444,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 90.6398,
-        "pct_vs_sma": 9.5,
-        "drift_short_pct": 30.15,
-        "drift_long_pct": 74.25,
+        "sma_struct": 90.6929,
+        "pct_vs_sma": 8.94,
+        "drift_short_pct": 31.2,
+        "drift_long_pct": 73.69,
         "adf_p": 0.0,
-        "levene_p": 0.01332,
-        "mad_ratio": 1.277,
+        "levene_p": 0.01229,
+        "mad_ratio": 1.283,
         "vol_ratio": 1.036,
         "filter0_ok": true,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 25.39,
-        "gjr_vol_z": 0.292,
-        "up_semi_pct": 18.73,
-        "dn_semi_pct": 22.91,
+        "gjr_ann_vol_pct": 24.34,
+        "gjr_vol_z": 0.015,
+        "up_semi_pct": 18.69,
+        "dn_semi_pct": 22.97,
         "hmm_p_bear": 0.007,
-        "bocpd_break_prob": 0.078,
+        "bocpd_break_prob": 0.08,
         "hurst_diag": {
-          "h_dfa2": 0.503,
-          "r2_dfa2": 0.9845,
-          "h_ksta": 0.577,
+          "h_dfa2": 0.513,
+          "r2_dfa2": 0.9822,
+          "h_ksta": 0.582,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -22224,10 +22223,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          58.599,
           58.8662,
           58.884,
           58.2785,
@@ -22982,10 +22981,10 @@
           97.47,
           98.05,
           98.52,
-          99.25
+          99.25,
+          98.8
         ],
         "sma_struct": [
-          54.406,
           54.4396,
           54.4788,
           54.5136,
@@ -23740,10 +23739,10 @@
           90.453,
           90.5173,
           90.5793,
-          90.6398
+          90.6398,
+          90.6929
         ],
         "up_semi_pct": [
-          11.29,
           11.0,
           11.0,
           10.95,
@@ -24498,10 +24497,10 @@
           19.28,
           19.3,
           19.19,
-          18.73
+          18.73,
+          18.69
         ],
         "dn_semi_pct": [
-          11.44,
           11.44,
           11.4,
           11.95,
@@ -25256,10 +25255,10 @@
           22.91,
           22.91,
           22.91,
-          22.91
+          22.91,
+          22.97
         ],
         "gjr_vol_z": [
-          -0.653,
           -0.799,
           -0.955,
           -0.878,
@@ -26014,13 +26013,13 @@
           1.287,
           0.939,
           0.598,
-          0.292
+          0.292,
+          0.015
         ],
         "pos_84": [
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -26770,6 +26769,7 @@
           0.7,
           0.7,
           0.7,
+          1.0,
           1.0,
           1.0,
           1.0
@@ -26789,7 +26789,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -27528,6 +27527,7 @@
           0.7,
           0.7,
           0.7,
+          1.0,
           1.0,
           1.0,
           1.0
@@ -27541,28 +27541,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 285.55,
-      "last_close_usd": 285.55,
+      "last_date": "2026-12-30",
+      "last_close_local": 282.05,
+      "last_close_usd": 282.05,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 457.39,
-          "ytd_2026_500_pnl": -42.61,
+          "ytd_2026_500_end": 451.78,
+          "ytd_2026_500_pnl": -48.22,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 986.2,
-            "cagr_pct": 22.06,
+            "days": 3016,
+            "cum_ret_pct": 972.88,
+            "cagr_pct": 21.93,
             "ann_vol_pct": 29.4,
-            "sharpe": 0.825,
+            "sharpe": 0.821,
             "max_dd_pct": -44.32
           }
         },
@@ -27573,10 +27573,10 @@
           "ytd_2026_500_end": 509.81,
           "ytd_2026_500_pnl": 9.81,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 104.93,
             "cagr_pct": 6.18,
-            "ann_vol_pct": 20.61,
+            "ann_vol_pct": 20.6,
             "sharpe": 0.394,
             "max_dd_pct": -36.14
           }
@@ -27588,10 +27588,10 @@
           "ytd_2026_500_end": 450.44,
           "ytd_2026_500_pnl": -49.56,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 123.54,
             "cagr_pct": 6.95,
-            "ann_vol_pct": 18.49,
+            "ann_vol_pct": 18.48,
             "sharpe": 0.455,
             "max_dd_pct": -34.51
           }
@@ -27603,7 +27603,7 @@
           "ytd_2026_500_end": 472.58,
           "ytd_2026_500_pnl": -27.42,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 146.66,
             "cagr_pct": 7.84,
             "ann_vol_pct": 18.66,
@@ -27622,7 +27622,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 251.284,
+          "hard_stop_local": 248.204,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -28176,7 +28176,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 251.284,
+          "hard_stop_local": 248.204,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -28658,32 +28658,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 333.3132,
-        "pct_vs_sma": -14.33,
-        "drift_short_pct": -19.98,
-        "drift_long_pct": 46.57,
+        "sma_struct": 333.1987,
+        "pct_vs_sma": -15.35,
+        "drift_short_pct": -21.8,
+        "drift_long_pct": 45.16,
         "adf_p": 0.0,
-        "levene_p": 0.76838,
-        "mad_ratio": 1.008,
-        "vol_ratio": 1.23,
+        "levene_p": 0.73776,
+        "mad_ratio": 1.014,
+        "vol_ratio": 1.228,
         "filter0_ok": false,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 37.05,
-        "gjr_vol_z": 0.709,
-        "up_semi_pct": 33.02,
-        "dn_semi_pct": 21.04,
-        "hmm_p_bear": 0.364,
-        "bocpd_break_prob": 0.058,
+        "gjr_ann_vol_pct": 36.78,
+        "gjr_vol_z": 0.665,
+        "up_semi_pct": 22.07,
+        "dn_semi_pct": 21.47,
+        "hmm_p_bear": 0.371,
+        "bocpd_break_prob": 0.062,
         "hurst_diag": {
-          "h_dfa2": 0.523,
-          "r2_dfa2": 0.9963,
-          "h_ksta": 0.592,
+          "h_dfa2": 0.508,
+          "r2_dfa2": 0.9923,
+          "h_ksta": 0.542,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -29438,10 +29437,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          140.0483,
           140.078,
           138.9397,
           138.8011,
@@ -30196,10 +30195,10 @@
           289.42,
           292.91,
           290.16,
-          285.55
+          285.55,
+          282.05
         ],
         "sma_struct": [
-          122.6997,
           122.9516,
           123.1954,
           123.4243,
@@ -30954,10 +30953,10 @@
           333.5335,
           333.4577,
           333.3938,
-          333.3132
+          333.3132,
+          333.1987
         ],
         "up_semi_pct": [
-          21.78,
           21.78,
           21.78,
           21.69,
@@ -31712,10 +31711,10 @@
           32.84,
           33.1,
           33.1,
-          33.02
+          33.02,
+          22.07
         ],
         "dn_semi_pct": [
-          14.17,
           13.42,
           13.7,
           13.7,
@@ -32470,10 +32469,10 @@
           21.7,
           21.37,
           20.29,
-          21.04
+          21.04,
+          21.47
         ],
         "gjr_vol_z": [
-          -0.884,
           -0.989,
           -0.979,
           -1.074,
@@ -33228,7 +33227,8 @@
           0.873,
           0.79,
           0.729,
-          0.709
+          0.709,
+          0.665
         ],
         "pos_84": [
           0.0,
@@ -33240,7 +33240,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -33936,6 +33935,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -33998,7 +33998,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -34694,6 +34693,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -34755,28 +34755,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 1569,
+      "rows": 1570,
       "first_date": "2020-09-30",
-      "last_date": "2026-12-29",
-      "last_close_local": 208.53,
-      "last_close_usd": 208.53,
+      "last_date": "2026-12-30",
+      "last_close_local": 212.92,
+      "last_close_usd": 212.92,
       "insufficient_history": false,
       "wf_start": "2022-09-30",
-      "wf_end": "2026-12-29",
-      "wf_days": 1065,
+      "wf_end": "2026-12-30",
+      "wf_days": 1066,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 586.58,
-          "ytd_2026_500_pnl": 86.58,
+          "ytd_2026_500_end": 598.93,
+          "ytd_2026_500_pnl": 98.93,
           "full": {
-            "days": 1065,
-            "cum_ret_pct": 2478.24,
-            "cagr_pct": 115.75,
-            "ann_vol_pct": 65.39,
-            "sharpe": 1.493,
+            "days": 1066,
+            "cum_ret_pct": 2532.51,
+            "cagr_pct": 116.66,
+            "ann_vol_pct": 65.37,
+            "sharpe": 1.5,
             "max_dd_pct": -48.22
           }
         },
@@ -34784,14 +34784,14 @@
           "exposure_pct": 54.3,
           "trades": 9,
           "win_rate_pct": 44.4,
-          "ytd_2026_500_end": 484.88,
-          "ytd_2026_500_pnl": -15.12,
+          "ytd_2026_500_end": 495.09,
+          "ytd_2026_500_pnl": -4.91,
           "full": {
-            "days": 1065,
-            "cum_ret_pct": 437.92,
-            "cagr_pct": 48.9,
-            "ann_vol_pct": 45.02,
-            "sharpe": 1.106,
+            "days": 1066,
+            "cum_ret_pct": 449.25,
+            "cagr_pct": 49.58,
+            "ann_vol_pct": 45.0,
+            "sharpe": 1.116,
             "max_dd_pct": -40.61
           }
         },
@@ -34799,29 +34799,29 @@
           "exposure_pct": 52.8,
           "trades": 11,
           "win_rate_pct": 45.5,
-          "ytd_2026_500_end": 472.52,
-          "ytd_2026_500_pnl": -27.48,
+          "ytd_2026_500_end": 482.47,
+          "ytd_2026_500_pnl": -17.53,
           "full": {
-            "days": 1065,
-            "cum_ret_pct": 488.02,
-            "cagr_pct": 52.07,
-            "ann_vol_pct": 44.05,
-            "sharpe": 1.169,
+            "days": 1066,
+            "cum_ret_pct": 500.4,
+            "cagr_pct": 52.76,
+            "ann_vol_pct": 44.04,
+            "sharpe": 1.179,
             "max_dd_pct": -42.6
           }
         },
         "3_Locked_GJR_6m_126d_Stop12": {
-          "exposure_pct": 53.7,
+          "exposure_pct": 53.8,
           "trades": 9,
           "win_rate_pct": 44.4,
-          "ytd_2026_500_end": 472.52,
-          "ytd_2026_500_pnl": -27.48,
+          "ytd_2026_500_end": 482.47,
+          "ytd_2026_500_pnl": -17.53,
           "full": {
-            "days": 1065,
-            "cum_ret_pct": 381.22,
-            "cagr_pct": 45.03,
-            "ann_vol_pct": 43.99,
-            "sharpe": 1.062,
+            "days": 1066,
+            "cum_ret_pct": 391.35,
+            "cagr_pct": 45.69,
+            "ann_vol_pct": 43.98,
+            "sharpe": 1.072,
             "max_dd_pct": -42.6
           }
         }
@@ -34830,25 +34830,25 @@
         "84": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 21/84)",
-          "days_held": 21,
+          "reason": "Trend + Calm Vol (Day 22/84)",
+          "days_held": 22,
           "max_hold": 84,
           "cooldown_left": 0,
           "entry_date": "2026-11-30",
           "entry_price_local": 168.39,
           "hard_stop_local": 148.1832,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 40.72,
+          "distance_to_stop_pct": 43.69,
           "trades_history": [
             {
               "entry_date": "2026-11-30",
               "exit_date": "OPEN",
-              "days_held": 21,
+              "days_held": 22,
               "entry_px_local": 168.39,
-              "exit_px_local": 208.53,
+              "exit_px_local": 212.92,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 23.71,
-              "pnl_500_usd": 118.57,
+              "net_ret_pct": 26.32,
+              "pnl_500_usd": 131.59,
               "is_open": true
             },
             {
@@ -34966,25 +34966,25 @@
         "126": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 21/126)",
-          "days_held": 21,
+          "reason": "Trend + Calm Vol (Day 22/126)",
+          "days_held": 22,
           "max_hold": 126,
           "cooldown_left": 0,
           "entry_date": "2026-11-30",
           "entry_price_local": 168.39,
           "hard_stop_local": 148.1832,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 40.72,
+          "distance_to_stop_pct": 43.69,
           "trades_history": [
             {
               "entry_date": "2026-11-30",
               "exit_date": "OPEN",
-              "days_held": 21,
+              "days_held": 22,
               "entry_px_local": 168.39,
-              "exit_px_local": 208.53,
+              "exit_px_local": 212.92,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 23.71,
-              "pnl_500_usd": 118.57,
+              "net_ret_pct": 26.32,
+              "pnl_500_usd": 131.59,
               "is_open": true
             },
             {
@@ -35080,32 +35080,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 159.4729,
-        "pct_vs_sma": 30.76,
-        "drift_short_pct": 78.73,
-        "drift_long_pct": 153.13,
+        "sma_struct": 159.7739,
+        "pct_vs_sma": 33.26,
+        "drift_short_pct": 69.35,
+        "drift_long_pct": 159.22,
         "adf_p": 0.0,
-        "levene_p": 0.20972,
-        "mad_ratio": 0.933,
-        "vol_ratio": 0.929,
+        "levene_p": 0.19586,
+        "mad_ratio": 0.923,
+        "vol_ratio": 0.932,
         "filter0_ok": true,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 56.59,
-        "gjr_vol_z": -0.893,
-        "up_semi_pct": 41.75,
-        "dn_semi_pct": 20.07,
-        "hmm_p_bear": 0.03,
-        "bocpd_break_prob": 0.056,
+        "gjr_ann_vol_pct": 56.03,
+        "gjr_vol_z": -0.981,
+        "up_semi_pct": 42.36,
+        "dn_semi_pct": 18.54,
+        "hmm_p_bear": 0.032,
+        "bocpd_break_prob": 0.051,
         "hurst_diag": {
-          "h_dfa2": 0.556,
-          "r2_dfa2": 0.9935,
-          "h_ksta": 0.586,
-          "label": "Smooth Trend"
+          "h_dfa2": 0.563,
+          "r2_dfa2": 0.9922,
+          "h_ksta": 0.519,
+          "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -35860,10 +35859,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          17.41,
           17.68,
           17.47,
           17.56,
@@ -36618,10 +36617,10 @@
           207.83,
           208.16,
           206.82,
-          208.53
+          208.53,
+          212.92
         ],
         "sma_struct": [
-          14.4463,
           14.4979,
           14.5459,
           14.5943,
@@ -37376,10 +37375,10 @@
           158.6356,
           158.9184,
           159.185,
-          159.4729
+          159.4729,
+          159.7739
         ],
         "up_semi_pct": [
-          20.66,
           21.33,
           21.33,
           18.21,
@@ -38134,10 +38133,10 @@
           45.71,
           45.55,
           45.26,
-          41.75
+          41.75,
+          42.36
         ],
         "dn_semi_pct": [
-          44.85,
           43.99,
           44.13,
           44.13,
@@ -38892,10 +38891,10 @@
           19.94,
           19.94,
           20.07,
-          20.07
+          20.07,
+          18.54
         ],
         "gjr_vol_z": [
-          -1.066,
           -1.134,
           -1.227,
           -1.324,
@@ -39650,7 +39649,8 @@
           -0.496,
           -0.64,
           -0.766,
-          -0.893
+          -0.893,
+          -0.981
         ],
         "pos_84": [
           0.0,
@@ -39672,7 +39672,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -40388,6 +40387,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -40430,7 +40430,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -41146,6 +41145,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -41177,28 +41177,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 476.95,
-      "last_close_usd": 476.95,
+      "last_date": "2026-12-30",
+      "last_close_local": 473.05,
+      "last_close_usd": 473.05,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 1113.54,
-          "ytd_2026_500_pnl": 613.54,
+          "ytd_2026_500_end": 1104.43,
+          "ytd_2026_500_pnl": 604.43,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 17745.43,
-            "cagr_pct": 54.24,
-            "ann_vol_pct": 60.69,
-            "sharpe": 1.012,
+            "days": 3016,
+            "cum_ret_pct": 17599.51,
+            "cagr_pct": 54.11,
+            "ann_vol_pct": 60.68,
+            "sharpe": 1.01,
             "max_dd_pct": -65.45
           }
         },
@@ -41209,10 +41209,10 @@
           "ytd_2026_500_end": 1013.85,
           "ytd_2026_500_pnl": 513.85,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 832.15,
-            "cagr_pct": 20.51,
-            "ann_vol_pct": 41.7,
+            "cagr_pct": 20.5,
+            "ann_vol_pct": 41.69,
             "sharpe": 0.655,
             "max_dd_pct": -49.39
           }
@@ -41224,10 +41224,10 @@
           "ytd_2026_500_end": 1215.8,
           "ytd_2026_500_pnl": 715.8,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 920.21,
-            "cagr_pct": 21.43,
-            "ann_vol_pct": 38.83,
+            "cagr_pct": 21.42,
+            "ann_vol_pct": 38.82,
             "sharpe": 0.693,
             "max_dd_pct": -44.08
           }
@@ -41239,10 +41239,10 @@
           "ytd_2026_500_end": 963.45,
           "ytd_2026_500_pnl": 463.45,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 630.55,
             "cagr_pct": 18.08,
-            "ann_vol_pct": 39.98,
+            "ann_vol_pct": 39.97,
             "sharpe": 0.615,
             "max_dd_pct": -54.77
           }
@@ -41258,7 +41258,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 419.716,
+          "hard_stop_local": 416.284,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -41691,7 +41691,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 419.716,
+          "hard_stop_local": 416.284,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -42030,32 +42030,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 460.9277,
-        "pct_vs_sma": 3.48,
-        "drift_short_pct": -17.9,
-        "drift_long_pct": 277.66,
-        "adf_p": 0.00052,
+        "sma_struct": 462.3101,
+        "pct_vs_sma": 2.32,
+        "drift_short_pct": -12.54,
+        "drift_long_pct": 278.26,
+        "adf_p": 0.0005,
         "levene_p": 2e-05,
-        "mad_ratio": 1.512,
+        "mad_ratio": 1.499,
         "vol_ratio": 1.231,
         "filter0_ok": false,
         "filter1_ok": false,
-        "gjr_ann_vol_pct": 80.4,
-        "gjr_vol_z": 1.028,
-        "up_semi_pct": 65.06,
-        "dn_semi_pct": 49.57,
-        "hmm_p_bear": 0.689,
-        "bocpd_break_prob": 0.093,
+        "gjr_ann_vol_pct": 78.81,
+        "gjr_vol_z": 0.909,
+        "up_semi_pct": 65.0,
+        "dn_semi_pct": 49.65,
+        "hmm_p_bear": 0.583,
+        "bocpd_break_prob": 0.102,
         "hurst_diag": {
-          "h_dfa2": 0.492,
-          "r2_dfa2": 0.9894,
-          "h_ksta": 0.541,
+          "h_dfa2": 0.507,
+          "r2_dfa2": 0.9905,
+          "h_ksta": 0.539,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -42810,10 +42809,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          139.6,
           143.41,
           146.07,
           148.76,
@@ -43568,10 +43567,10 @@
           487.62,
           481.1,
           484.13,
-          476.95
+          476.95,
+          473.05
         ],
         "sma_struct": [
-          108.1701,
           108.4738,
           108.7941,
           109.1007,
@@ -44326,10 +44325,10 @@
           456.6966,
           458.078,
           459.5099,
-          460.9277
+          460.9277,
+          462.3101
         ],
         "up_semi_pct": [
-          38.95,
           40.05,
           40.54,
           41.03,
@@ -45084,10 +45083,10 @@
           66.83,
           66.83,
           66.86,
-          65.06
+          65.06,
+          65.0
         ],
         "dn_semi_pct": [
-          16.99,
           16.99,
           16.99,
           16.89,
@@ -45842,10 +45841,10 @@
           58.99,
           49.68,
           49.3,
-          49.57
+          49.57,
+          49.65
         ],
         "gjr_vol_z": [
-          -1.166,
           -1.204,
           -1.314,
           -1.417,
@@ -46600,7 +46599,8 @@
           1.39,
           1.268,
           1.143,
-          1.028
+          1.028,
+          0.909
         ],
         "pos_84": [
           0.0,
@@ -46612,7 +46612,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -47278,6 +47277,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -47370,7 +47370,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -48036,6 +48035,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -48127,28 +48127,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 376.57,
-      "last_close_usd": 376.57,
+      "last_date": "2026-12-30",
+      "last_close_local": 376.13,
+      "last_close_usd": 376.13,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 1174.46,
-          "ytd_2026_500_pnl": 674.46,
+          "ytd_2026_500_end": 1173.08,
+          "ytd_2026_500_pnl": 673.08,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 1084.19,
-            "cagr_pct": 22.95,
+            "days": 3016,
+            "cum_ret_pct": 1082.81,
+            "cagr_pct": 22.93,
             "ann_vol_pct": 40.08,
-            "sharpe": 0.718,
+            "sharpe": 0.717,
             "max_dd_pct": -79.67
           }
         },
@@ -48156,28 +48156,28 @@
           "exposure_pct": 58.9,
           "trades": 27,
           "win_rate_pct": 51.9,
-          "ytd_2026_500_end": 1063.0,
-          "ytd_2026_500_pnl": 563.0,
+          "ytd_2026_500_end": 1061.76,
+          "ytd_2026_500_pnl": 561.76,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 626.2,
-            "cagr_pct": 18.02,
-            "ann_vol_pct": 24.11,
+            "days": 3016,
+            "cum_ret_pct": 625.35,
+            "cagr_pct": 18.01,
+            "ann_vol_pct": 24.1,
             "sharpe": 0.808,
             "max_dd_pct": -36.31
           }
         },
         "2_Locked_GJR_4m_84d_Stop12": {
-          "exposure_pct": 56.1,
+          "exposure_pct": 56.2,
           "trades": 36,
           "win_rate_pct": 50.0,
-          "ytd_2026_500_end": 992.41,
-          "ytd_2026_500_pnl": 492.41,
+          "ytd_2026_500_end": 991.25,
+          "ytd_2026_500_pnl": 491.25,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 522.08,
-            "cagr_pct": 16.51,
-            "ann_vol_pct": 23.07,
+            "days": 3016,
+            "cum_ret_pct": 521.35,
+            "cagr_pct": 16.49,
+            "ann_vol_pct": 23.06,
             "sharpe": 0.778,
             "max_dd_pct": -32.96
           }
@@ -48186,14 +48186,14 @@
           "exposure_pct": 57.3,
           "trades": 29,
           "win_rate_pct": 55.2,
-          "ytd_2026_500_end": 1023.16,
-          "ytd_2026_500_pnl": 523.16,
+          "ytd_2026_500_end": 1021.96,
+          "ytd_2026_500_pnl": 521.96,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 771.59,
-            "cagr_pct": 19.84,
+            "days": 3016,
+            "cum_ret_pct": 770.58,
+            "cagr_pct": 19.82,
             "ann_vol_pct": 23.15,
-            "sharpe": 0.898,
+            "sharpe": 0.897,
             "max_dd_pct": -33.33
           }
         }
@@ -48202,25 +48202,25 @@
         "84": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 22/84)",
-          "days_held": 22,
+          "reason": "Trend + Calm Vol (Day 23/84)",
+          "days_held": 23,
           "max_hold": 84,
           "cooldown_left": 0,
           "entry_date": "2026-11-27",
           "entry_price_local": 359.8,
           "hard_stop_local": 316.624,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 18.93,
+          "distance_to_stop_pct": 18.79,
           "trades_history": [
             {
               "entry_date": "2026-11-27",
               "exit_date": "OPEN",
-              "days_held": 22,
+              "days_held": 23,
               "entry_px_local": 359.8,
-              "exit_px_local": 376.57,
+              "exit_px_local": 376.13,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 4.56,
-              "pnl_500_usd": 22.78,
+              "net_ret_pct": 4.43,
+              "pnl_500_usd": 22.17,
               "is_open": true
             },
             {
@@ -48613,25 +48613,25 @@
         "126": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 22/126)",
-          "days_held": 22,
+          "reason": "Trend + Calm Vol (Day 23/126)",
+          "days_held": 23,
           "max_hold": 126,
           "cooldown_left": 0,
           "entry_date": "2026-11-27",
           "entry_price_local": 359.8,
           "hard_stop_local": 316.624,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 18.93,
+          "distance_to_stop_pct": 18.79,
           "trades_history": [
             {
               "entry_date": "2026-11-27",
               "exit_date": "OPEN",
-              "days_held": 22,
+              "days_held": 23,
               "entry_px_local": 359.8,
-              "exit_px_local": 376.57,
+              "exit_px_local": 376.13,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 4.56,
-              "pnl_500_usd": 22.78,
+              "net_ret_pct": 4.43,
+              "pnl_500_usd": 22.17,
               "is_open": true
             },
             {
@@ -48947,32 +48947,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 324.5413,
-        "pct_vs_sma": 16.03,
-        "drift_short_pct": 48.1,
-        "drift_long_pct": 188.5,
+        "sma_struct": 325.2879,
+        "pct_vs_sma": 15.63,
+        "drift_short_pct": 42.79,
+        "drift_long_pct": 188.08,
         "adf_p": 0.0,
-        "levene_p": 0.01509,
+        "levene_p": 0.0151,
         "mad_ratio": 1.351,
-        "vol_ratio": 1.147,
+        "vol_ratio": 1.146,
         "filter0_ok": true,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 31.83,
-        "gjr_vol_z": -0.517,
-        "up_semi_pct": 23.73,
-        "dn_semi_pct": 18.98,
-        "hmm_p_bear": 0.005,
-        "bocpd_break_prob": 0.068,
+        "gjr_ann_vol_pct": 31.05,
+        "gjr_vol_z": -0.724,
+        "up_semi_pct": 20.91,
+        "dn_semi_pct": 18.99,
+        "hmm_p_bear": 0.003,
+        "bocpd_break_prob": 0.062,
         "hurst_diag": {
-          "h_dfa2": 0.57,
-          "r2_dfa2": 0.9826,
-          "h_ksta": 0.57,
+          "h_dfa2": 0.59,
+          "r2_dfa2": 0.9838,
+          "h_ksta": 0.568,
           "label": "Smooth Trend"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -49727,10 +49726,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          142.5882,
           143.7318,
           141.6525,
           138.8172,
@@ -50485,10 +50484,10 @@
           364.73,
           366.14,
           365.38,
-          376.57
+          376.57,
+          376.13
         ],
         "sma_struct": [
-          125.5473,
           125.6689,
           125.8023,
           125.903,
@@ -51243,10 +51242,10 @@
           322.3841,
           323.0917,
           323.7789,
-          324.5413
+          324.5413,
+          325.2879
         ],
         "up_semi_pct": [
-          17.53,
           17.74,
           17.57,
           17.57,
@@ -52001,10 +52000,10 @@
           25.07,
           25.1,
           25.1,
-          23.73
+          23.73,
+          20.91
         ],
         "dn_semi_pct": [
-          18.09,
           18.09,
           18.78,
           20.0,
@@ -52759,10 +52758,10 @@
           21.05,
           20.9,
           18.98,
-          18.98
+          18.98,
+          18.99
         ],
         "gjr_vol_z": [
-          -0.508,
           -0.629,
           -0.534,
           -0.284,
@@ -53517,7 +53516,8 @@
           -0.576,
           -0.781,
           -0.919,
-          -0.517
+          -0.517,
+          -0.724
         ],
         "pos_84": [
           1.0,
@@ -53572,7 +53572,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -54254,6 +54253,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -54283,7 +54283,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -55012,6 +55011,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -55044,43 +55044,43 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 1350.39,
-      "last_close_usd": 1350.39,
+      "last_date": "2026-12-30",
+      "last_close_local": 1339.25,
+      "last_close_usd": 1339.25,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 632.08,
-          "ytd_2026_500_pnl": 132.08,
+          "ytd_2026_500_end": 626.86,
+          "ytd_2026_500_pnl": 126.86,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 2297.93,
-            "cagr_pct": 30.42,
+            "days": 3016,
+            "cum_ret_pct": 2278.15,
+            "cagr_pct": 30.31,
             "ann_vol_pct": 29.75,
-            "sharpe": 1.041,
+            "sharpe": 1.038,
             "max_dd_pct": -34.48
           }
         },
         "1_NoGJR_6m_126d_Stop12": {
-          "exposure_pct": 65.4,
+          "exposure_pct": 65.5,
           "trades": 31,
           "win_rate_pct": 45.2,
-          "ytd_2026_500_end": 498.55,
-          "ytd_2026_500_pnl": -1.45,
+          "ytd_2026_500_end": 494.44,
+          "ytd_2026_500_pnl": -5.56,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 391.02,
-            "cagr_pct": 14.23,
-            "ann_vol_pct": 23.34,
-            "sharpe": 0.685,
+            "days": 3016,
+            "cum_ret_pct": 386.97,
+            "cagr_pct": 14.14,
+            "ann_vol_pct": 23.33,
+            "sharpe": 0.682,
             "max_dd_pct": -40.22
           }
         },
@@ -55088,14 +55088,14 @@
           "exposure_pct": 62.9,
           "trades": 42,
           "win_rate_pct": 50.0,
-          "ytd_2026_500_end": 440.82,
-          "ytd_2026_500_pnl": -59.18,
+          "ytd_2026_500_end": 437.18,
+          "ytd_2026_500_pnl": -62.82,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 353.0,
-            "cagr_pct": 13.46,
+            "days": 3016,
+            "cum_ret_pct": 349.26,
+            "cagr_pct": 13.38,
             "ann_vol_pct": 22.13,
-            "sharpe": 0.68,
+            "sharpe": 0.677,
             "max_dd_pct": -33.77
           }
         },
@@ -55103,14 +55103,14 @@
           "exposure_pct": 64.0,
           "trades": 36,
           "win_rate_pct": 50.0,
-          "ytd_2026_500_end": 498.55,
-          "ytd_2026_500_pnl": -1.45,
+          "ytd_2026_500_end": 494.44,
+          "ytd_2026_500_pnl": -5.56,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 365.95,
-            "cagr_pct": 13.73,
+            "days": 3016,
+            "cum_ret_pct": 362.11,
+            "cagr_pct": 13.64,
             "ann_vol_pct": 22.3,
-            "sharpe": 0.687,
+            "sharpe": 0.684,
             "max_dd_pct": -33.77
           }
         }
@@ -55119,25 +55119,25 @@
         "84": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 52/84)",
-          "days_held": 52,
+          "reason": "Trend + Calm Vol (Day 53/84)",
+          "days_held": 53,
           "max_hold": 84,
           "cooldown_left": 0,
           "entry_date": "2026-10-15",
           "entry_price_local": 1250.0929,
           "hard_stop_local": 1100.0817,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 22.75,
+          "distance_to_stop_pct": 21.74,
           "trades_history": [
             {
               "entry_date": "2026-10-15",
               "exit_date": "OPEN",
-              "days_held": 52,
+              "days_held": 53,
               "entry_px_local": 1250.0929,
-              "exit_px_local": 1350.39,
+              "exit_px_local": 1339.25,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 7.92,
-              "pnl_500_usd": 39.58,
+              "net_ret_pct": 7.02,
+              "pnl_500_usd": 35.12,
               "is_open": true
             },
             {
@@ -55596,25 +55596,25 @@
         "126": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 10/126)",
-          "days_held": 10,
+          "reason": "Trend + Calm Vol (Day 11/126)",
+          "days_held": 11,
           "max_hold": 126,
           "cooldown_left": 0,
           "entry_date": "2026-12-15",
           "entry_price_local": 1347.48,
           "hard_stop_local": 1185.7824,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 13.88,
+          "distance_to_stop_pct": 12.94,
           "trades_history": [
             {
               "entry_date": "2026-12-15",
               "exit_date": "OPEN",
-              "days_held": 10,
+              "days_held": 11,
               "entry_px_local": 1347.48,
-              "exit_px_local": 1350.39,
+              "exit_px_local": 1339.25,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 0.12,
-              "pnl_500_usd": 0.58,
+              "net_ret_pct": -0.71,
+              "pnl_500_usd": -3.55,
               "is_open": true
             },
             {
@@ -56007,32 +56007,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 1159.4329,
-        "pct_vs_sma": 16.47,
-        "drift_short_pct": 12.88,
-        "drift_long_pct": 72.02,
+        "sma_struct": 1161.205,
+        "pct_vs_sma": 15.33,
+        "drift_short_pct": 12.68,
+        "drift_long_pct": 70.93,
         "adf_p": 0.0,
-        "levene_p": 0.45613,
-        "mad_ratio": 0.957,
-        "vol_ratio": 0.855,
+        "levene_p": 0.47048,
+        "mad_ratio": 0.945,
+        "vol_ratio": 0.844,
         "filter0_ok": true,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 26.83,
-        "gjr_vol_z": -1.474,
-        "up_semi_pct": 13.27,
-        "dn_semi_pct": 14.19,
-        "hmm_p_bear": 0.019,
-        "bocpd_break_prob": 0.057,
+        "gjr_ann_vol_pct": 27.16,
+        "gjr_vol_z": -1.382,
+        "up_semi_pct": 13.26,
+        "dn_semi_pct": 14.47,
+        "hmm_p_bear": 0.023,
+        "bocpd_break_prob": 0.046,
         "hurst_diag": {
-          "h_dfa2": 0.494,
-          "r2_dfa2": 0.9863,
-          "h_ksta": 0.65,
+          "h_dfa2": 0.477,
+          "r2_dfa2": 0.9927,
+          "h_ksta": 0.6,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -56787,10 +56786,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          559.1129,
           559.3874,
           570.013,
           569.366,
@@ -57545,10 +57544,10 @@
           1329.23,
           1349.8101,
           1346.24,
-          1350.39
+          1350.39,
+          1339.25
         ],
         "sma_struct": [
-          480.0417,
           481.3048,
           482.5749,
           483.8293,
@@ -58303,10 +58302,10 @@
           1153.947,
           1155.7186,
           1157.5848,
-          1159.4329
+          1159.4329,
+          1161.205
         ],
         "up_semi_pct": [
-          11.27,
           10.72,
           12.54,
           12.54,
@@ -59061,10 +59060,10 @@
           16.19,
           13.23,
           13.23,
-          13.27
+          13.27,
+          13.26
         ],
         "dn_semi_pct": [
-          18.71,
           18.71,
           17.87,
           17.87,
@@ -59819,10 +59818,10 @@
           14.66,
           14.66,
           14.19,
-          14.19
+          14.19,
+          14.47
         ],
         "gjr_vol_z": [
-          0.047,
           -0.173,
           -0.145,
           -0.319,
@@ -60577,7 +60576,8 @@
           -1.233,
           -1.289,
           -1.376,
-          -1.474
+          -1.474,
+          -1.382
         ],
         "pos_84": [
           1.0,
@@ -60651,7 +60651,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -61284,6 +61283,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -61404,7 +61404,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -62084,6 +62083,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -62104,28 +62104,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 124.61,
-      "last_close_usd": 124.61,
+      "last_date": "2026-12-30",
+      "last_close_local": 123.3,
+      "last_close_usd": 123.3,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 563.92,
-          "ytd_2026_500_pnl": 63.92,
+          "ytd_2026_500_end": 558.0,
+          "ytd_2026_500_pnl": 58.0,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 440.75,
-            "cagr_pct": 15.15,
+            "days": 3016,
+            "cum_ret_pct": 435.06,
+            "cagr_pct": 15.04,
             "ann_vol_pct": 21.91,
-            "sharpe": 0.754,
+            "sharpe": 0.749,
             "max_dd_pct": -36.44
           }
         },
@@ -62133,29 +62133,29 @@
           "exposure_pct": 49.9,
           "trades": 32,
           "win_rate_pct": 28.1,
-          "ytd_2026_500_end": 407.46,
-          "ytd_2026_500_pnl": -92.54,
+          "ytd_2026_500_end": 403.17,
+          "ytd_2026_500_pnl": -96.83,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 18.21,
-            "cagr_pct": 1.41,
+            "days": 3016,
+            "cum_ret_pct": 16.96,
+            "cagr_pct": 1.32,
             "ann_vol_pct": 14.74,
-            "sharpe": 0.169,
+            "sharpe": 0.163,
             "max_dd_pct": -37.23
           }
         },
         "2_Locked_GJR_4m_84d_Stop12": {
-          "exposure_pct": 47.4,
+          "exposure_pct": 47.5,
           "trades": 41,
           "win_rate_pct": 39.0,
-          "ytd_2026_500_end": 426.6,
-          "ytd_2026_500_pnl": -73.4,
+          "ytd_2026_500_end": 422.11,
+          "ytd_2026_500_pnl": -77.89,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 47.46,
-            "cagr_pct": 3.3,
+            "days": 3016,
+            "cum_ret_pct": 45.91,
+            "cagr_pct": 3.21,
             "ann_vol_pct": 13.83,
-            "sharpe": 0.304,
+            "sharpe": 0.298,
             "max_dd_pct": -31.78
           }
         },
@@ -62163,14 +62163,14 @@
           "exposure_pct": 48.1,
           "trades": 37,
           "win_rate_pct": 32.4,
-          "ytd_2026_500_end": 426.6,
-          "ytd_2026_500_pnl": -73.4,
+          "ytd_2026_500_end": 422.11,
+          "ytd_2026_500_pnl": -77.89,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 35.69,
-            "cagr_pct": 2.58,
+            "days": 3016,
+            "cum_ret_pct": 34.26,
+            "cagr_pct": 2.49,
             "ann_vol_pct": 13.86,
-            "sharpe": 0.254,
+            "sharpe": 0.247,
             "max_dd_pct": -33.14
           }
         }
@@ -62179,25 +62179,25 @@
         "84": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 26/84)",
-          "days_held": 26,
+          "reason": "Trend + Calm Vol (Day 27/84)",
+          "days_held": 27,
           "max_hold": 84,
           "cooldown_left": 0,
           "entry_date": "2026-11-20",
           "entry_price_local": 127.6954,
           "hard_stop_local": 112.3719,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 10.89,
+          "distance_to_stop_pct": 9.72,
           "trades_history": [
             {
               "entry_date": "2026-11-20",
               "exit_date": "OPEN",
-              "days_held": 26,
+              "days_held": 27,
               "entry_px_local": 127.6954,
-              "exit_px_local": 124.61,
+              "exit_px_local": 123.3,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": -2.51,
-              "pnl_500_usd": -12.57,
+              "net_ret_pct": -3.54,
+              "pnl_500_usd": -17.69,
               "is_open": true
             },
             {
@@ -62645,25 +62645,25 @@
         "126": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 26/126)",
-          "days_held": 26,
+          "reason": "Trend + Calm Vol (Day 27/126)",
+          "days_held": 27,
           "max_hold": 126,
           "cooldown_left": 0,
           "entry_date": "2026-11-20",
           "entry_price_local": 127.6954,
           "hard_stop_local": 112.3719,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 10.89,
+          "distance_to_stop_pct": 9.72,
           "trades_history": [
             {
               "entry_date": "2026-11-20",
               "exit_date": "OPEN",
-              "days_held": 26,
+              "days_held": 27,
               "entry_px_local": 127.6954,
-              "exit_px_local": 124.61,
+              "exit_px_local": 123.3,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": -2.51,
-              "pnl_500_usd": -12.57,
+              "net_ret_pct": -3.54,
+              "pnl_500_usd": -17.69,
               "is_open": true
             },
             {
@@ -63067,32 +63067,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 118.3853,
-        "pct_vs_sma": 5.26,
-        "drift_short_pct": 10.5,
-        "drift_long_pct": 36.88,
+        "sma_struct": 118.377,
+        "pct_vs_sma": 4.16,
+        "drift_short_pct": 13.8,
+        "drift_long_pct": 35.28,
         "adf_p": 0.0,
-        "levene_p": 0.29037,
-        "mad_ratio": 1.119,
-        "vol_ratio": 0.841,
+        "levene_p": 0.29074,
+        "mad_ratio": 1.112,
+        "vol_ratio": 0.814,
         "filter0_ok": true,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 18.95,
-        "gjr_vol_z": -1.153,
+        "gjr_ann_vol_pct": 19.2,
+        "gjr_vol_z": -1.081,
         "up_semi_pct": 7.91,
-        "dn_semi_pct": 14.89,
-        "hmm_p_bear": 0.019,
-        "bocpd_break_prob": 0.057,
+        "dn_semi_pct": 12.99,
+        "hmm_p_bear": 0.035,
+        "bocpd_break_prob": 0.054,
         "hurst_diag": {
-          "h_dfa2": 0.509,
-          "r2_dfa2": 0.9908,
-          "h_ksta": 0.601,
+          "h_dfa2": 0.519,
+          "r2_dfa2": 0.9907,
+          "h_ksta": 0.558,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -63847,10 +63846,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          50.6845,
           50.6069,
           51.0825,
           50.9822,
@@ -64605,10 +64604,10 @@
           123.35,
           124.71,
           124.33,
-          124.61
+          124.61,
+          123.3
         ],
         "sma_struct": [
-          49.9601,
           49.9949,
           50.0314,
           50.0662,
@@ -65363,10 +65362,10 @@
           118.3781,
           118.3893,
           118.3895,
-          118.3853
+          118.3853,
+          118.377
         ],
         "up_semi_pct": [
-          11.34,
           10.91,
           11.27,
           10.5,
@@ -66121,10 +66120,10 @@
           10.46,
           8.47,
           8.47,
+          7.91,
           7.91
         ],
         "dn_semi_pct": [
-          10.45,
           10.46,
           10.46,
           10.49,
@@ -66879,10 +66878,10 @@
           14.89,
           14.89,
           14.89,
-          14.89
+          14.89,
+          12.99
         ],
         "gjr_vol_z": [
-          0.117,
           -0.089,
           -0.195,
           -0.368,
@@ -67637,7 +67636,8 @@
           -0.921,
           -0.973,
           -1.055,
-          -1.153
+          -1.153,
+          -1.081
         ],
         "pos_84": [
           1.0,
@@ -67723,7 +67723,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -68370,6 +68369,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -68523,7 +68523,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -69128,6 +69127,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -69164,28 +69164,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 507.71,
-      "last_close_usd": 507.71,
+      "last_date": "2026-12-30",
+      "last_close_local": 522.92,
+      "last_close_usd": 522.92,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 1378.15,
-          "ytd_2026_500_pnl": 878.15,
+          "ytd_2026_500_end": 1419.44,
+          "ytd_2026_500_pnl": 919.44,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 2382.84,
-            "cagr_pct": 30.8,
+            "days": 3016,
+            "cum_ret_pct": 2457.22,
+            "cagr_pct": 31.11,
             "ann_vol_pct": 40.02,
-            "sharpe": 0.874,
+            "sharpe": 0.88,
             "max_dd_pct": -47.98
           }
         },
@@ -69196,7 +69196,7 @@
           "ytd_2026_500_end": 775.24,
           "ytd_2026_500_pnl": 275.24,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 90.47,
             "cagr_pct": 5.53,
             "ann_vol_pct": 28.34,
@@ -69211,7 +69211,7 @@
           "ytd_2026_500_end": 775.24,
           "ytd_2026_500_pnl": 275.24,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 37.06,
             "cagr_pct": 2.67,
             "ann_vol_pct": 27.51,
@@ -69226,7 +69226,7 @@
           "ytd_2026_500_end": 775.24,
           "ytd_2026_500_pnl": 275.24,
           "full": {
-            "days": 3015,
+            "days": 3016,
             "cum_ret_pct": 69.72,
             "cagr_pct": 4.52,
             "ann_vol_pct": 27.6,
@@ -69245,7 +69245,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 446.7848,
+          "hard_stop_local": 460.1696,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -69689,7 +69689,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 446.7848,
+          "hard_stop_local": 460.1696,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -70083,32 +70083,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 317.0884,
-        "pct_vs_sma": 60.12,
-        "drift_short_pct": 48.88,
-        "drift_long_pct": 167.91,
+        "sma_struct": 318.8658,
+        "pct_vs_sma": 63.99,
+        "drift_short_pct": 48.54,
+        "drift_long_pct": 177.41,
         "adf_p": 0.0,
         "levene_p": 0.0,
-        "mad_ratio": 1.739,
-        "vol_ratio": 1.156,
+        "mad_ratio": 1.748,
+        "vol_ratio": 1.157,
         "filter0_ok": true,
         "filter1_ok": false,
-        "gjr_ann_vol_pct": 35.66,
-        "gjr_vol_z": -0.985,
-        "up_semi_pct": 63.18,
+        "gjr_ann_vol_pct": 36.39,
+        "gjr_vol_z": -0.89,
+        "up_semi_pct": 54.55,
         "dn_semi_pct": 21.51,
-        "hmm_p_bear": 0.033,
-        "bocpd_break_prob": 0.091,
+        "hmm_p_bear": 0.036,
+        "bocpd_break_prob": 0.063,
         "hurst_diag": {
-          "h_dfa2": 0.524,
-          "r2_dfa2": 0.9832,
-          "h_ksta": 0.525,
+          "h_dfa2": 0.54,
+          "r2_dfa2": 0.981,
+          "h_ksta": 0.579,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -70863,10 +70862,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          149.105,
           150.41,
           148.75,
           147.79,
@@ -71621,10 +71620,10 @@
           496.6,
           500.95,
           500.11,
-          507.71
+          507.71,
+          522.92
         ],
         "sma_struct": [
-          116.296,
           116.5838,
           116.8628,
           117.1405,
@@ -72379,10 +72378,10 @@
           312.0449,
           313.725,
           315.385,
-          317.0884
+          317.0884,
+          318.8658
         ],
         "up_semi_pct": [
-          27.02,
           26.91,
           26.63,
           24.21,
@@ -73137,10 +73136,10 @@
           63.78,
           63.85,
           63.78,
-          63.18
+          63.18,
+          54.55
         ],
         "dn_semi_pct": [
-          21.98,
           21.98,
           22.31,
           22.42,
@@ -73895,10 +73894,10 @@
           21.51,
           21.5,
           21.51,
+          21.51,
           21.51
         ],
         "gjr_vol_z": [
-          0.292,
           0.102,
           0.065,
           -0.05,
@@ -74653,7 +74652,8 @@
           -0.7,
           -0.832,
           -0.936,
-          -0.985
+          -0.985,
+          -0.89
         ],
         "pos_84": [
           1.0,
@@ -74694,7 +74694,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -75331,6 +75330,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -75446,7 +75446,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -76089,6 +76088,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -76180,28 +76180,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 1833,
+      "rows": 1834,
       "first_date": "2019-09-13",
-      "last_date": "2026-12-29",
-      "last_close_local": 397.54,
-      "last_close_usd": 397.54,
+      "last_date": "2026-12-30",
+      "last_close_local": 417.01,
+      "last_close_usd": 417.01,
       "insufficient_history": false,
       "wf_start": "2021-09-14",
-      "wf_end": "2026-12-29",
-      "wf_days": 1329,
+      "wf_end": "2026-12-30",
+      "wf_days": 1330,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 1008.22,
-          "ytd_2026_500_pnl": 508.22,
+          "ytd_2026_500_end": 1057.6,
+          "ytd_2026_500_pnl": 557.6,
           "full": {
-            "days": 1329,
-            "cum_ret_pct": 218.48,
-            "cagr_pct": 24.56,
-            "ann_vol_pct": 69.72,
-            "sharpe": 0.663,
+            "days": 1330,
+            "cum_ret_pct": 234.08,
+            "cagr_pct": 25.68,
+            "ann_vol_pct": 69.73,
+            "sharpe": 0.676,
             "max_dd_pct": -82.58
           }
         },
@@ -76212,10 +76212,10 @@
           "ytd_2026_500_end": 600.13,
           "ytd_2026_500_pnl": 100.13,
           "full": {
-            "days": 1329,
+            "days": 1330,
             "cum_ret_pct": 79.65,
-            "cagr_pct": 11.75,
-            "ann_vol_pct": 33.73,
+            "cagr_pct": 11.74,
+            "ann_vol_pct": 33.72,
             "sharpe": 0.497,
             "max_dd_pct": -57.18
           }
@@ -76227,25 +76227,25 @@
           "ytd_2026_500_end": 616.69,
           "ytd_2026_500_pnl": 116.69,
           "full": {
-            "days": 1329,
+            "days": 1330,
             "cum_ret_pct": 173.99,
-            "cagr_pct": 21.06,
-            "ann_vol_pct": 30.91,
+            "cagr_pct": 21.04,
+            "ann_vol_pct": 30.9,
             "sharpe": 0.772,
             "max_dd_pct": -44.85
           }
         },
         "3_Locked_GJR_6m_126d_Stop12": {
-          "exposure_pct": 33.9,
+          "exposure_pct": 33.8,
           "trades": 13,
           "win_rate_pct": 46.2,
           "ytd_2026_500_end": 616.69,
           "ytd_2026_500_pnl": 116.69,
           "full": {
-            "days": 1329,
+            "days": 1330,
             "cum_ret_pct": 139.91,
-            "cagr_pct": 18.05,
-            "ann_vol_pct": 31.24,
+            "cagr_pct": 18.03,
+            "ann_vol_pct": 31.22,
             "sharpe": 0.686,
             "max_dd_pct": -44.85
           }
@@ -76255,13 +76255,13 @@
         "84": {
           "status": "STAY IN CASH (0x)",
           "signal_mult": 0.0,
-          "reason": "One-Sided Levene Spike (MAD 1.48x)",
+          "reason": "One-Sided Levene Spike (MAD 1.47x)",
           "days_held": 0,
           "max_hold": 84,
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 349.8352,
+          "hard_stop_local": 366.9688,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -76424,13 +76424,13 @@
         "126": {
           "status": "STAY IN CASH (0x)",
           "signal_mult": 0.0,
-          "reason": "One-Sided Levene Spike (MAD 1.48x)",
+          "reason": "One-Sided Levene Spike (MAD 1.47x)",
           "days_held": 0,
           "max_hold": 126,
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 349.8352,
+          "hard_stop_local": 366.9688,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -76581,33 +76581,32 @@
         }
       },
       "diagnostics": {
-        "weekly_gate_date": "2026-12-22",
-        "sma_struct": 276.6515,
-        "pct_vs_sma": 43.7,
-        "drift_short_pct": 62.08,
-        "drift_long_pct": 253.12,
+        "weekly_gate_date": "2026-12-30",
+        "sma_struct": 277.6999,
+        "pct_vs_sma": 50.17,
+        "drift_short_pct": 69.3,
+        "drift_long_pct": 270.31,
         "adf_p": 0.0,
-        "levene_p": 1e-05,
-        "mad_ratio": 1.444,
-        "vol_ratio": 1.089,
+        "levene_p": 0.0,
+        "mad_ratio": 1.475,
+        "vol_ratio": 1.093,
         "filter0_ok": true,
         "filter1_ok": false,
-        "gjr_ann_vol_pct": 72.91,
-        "gjr_vol_z": 0.269,
-        "up_semi_pct": 74.91,
+        "gjr_ann_vol_pct": 72.34,
+        "gjr_vol_z": 0.224,
+        "up_semi_pct": 66.32,
         "dn_semi_pct": 45.03,
-        "hmm_p_bear": 0.315,
-        "bocpd_break_prob": 0.092,
+        "hmm_p_bear": 0.328,
+        "bocpd_break_prob": 0.071,
         "hurst_diag": {
-          "h_dfa2": 0.485,
-          "r2_dfa2": 0.9809,
-          "h_ksta": 0.587,
+          "h_dfa2": 0.475,
+          "r2_dfa2": 0.9787,
+          "h_ksta": 0.528,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -77362,10 +77361,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          84.32,
           85.76,
           85.55,
           84.68,
@@ -78120,10 +78119,10 @@
           395.37,
           396.92,
           393.82,
-          397.54
+          397.54,
+          417.01
         ],
         "sma_struct": [
-          63.504,
           63.6692,
           63.8207,
           63.9701,
@@ -78878,10 +78877,10 @@
           273.8979,
           274.8175,
           275.726,
-          276.6515
+          276.6515,
+          277.6999
         ],
         "up_semi_pct": [
-          29.87,
           30.44,
           30.33,
           30.21,
@@ -79636,10 +79635,10 @@
           76.54,
           76.56,
           76.56,
-          74.91
+          74.91,
+          66.32
         ],
         "dn_semi_pct": [
-          16.05,
           16.0,
           16.02,
           16.41,
@@ -80394,10 +80393,10 @@
           45.44,
           45.21,
           45.03,
+          45.03,
           45.03
         ],
         "gjr_vol_z": [
-          -1.933,
           -1.973,
           -2.011,
           -2.012,
@@ -81152,7 +81151,8 @@
           0.505,
           0.425,
           0.348,
-          0.269
+          0.269,
+          0.224
         ],
         "pos_84": [
           0.0,
@@ -81195,7 +81195,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -81836,6 +81835,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -81953,7 +81953,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -82594,6 +82593,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -82679,43 +82679,43 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 366.76,
-      "last_close_usd": 366.76,
+      "last_date": "2026-12-30",
+      "last_close_local": 365.75,
+      "last_close_usd": 365.75,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 547.22,
-          "ytd_2026_500_pnl": 47.22,
+          "ytd_2026_500_end": 545.71,
+          "ytd_2026_500_pnl": 45.71,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 458.37,
-            "cagr_pct": 15.46,
+            "days": 3016,
+            "cum_ret_pct": 456.83,
+            "cagr_pct": 15.43,
             "ann_vol_pct": 26.56,
-            "sharpe": 0.675,
+            "sharpe": 0.674,
             "max_dd_pct": -38.95
           }
         },
         "1_NoGJR_6m_126d_Stop12": {
-          "exposure_pct": 58.8,
+          "exposure_pct": 58.9,
           "trades": 36,
           "win_rate_pct": 41.7,
-          "ytd_2026_500_end": 514.16,
-          "ytd_2026_500_pnl": 14.16,
+          "ytd_2026_500_end": 512.75,
+          "ytd_2026_500_pnl": 12.75,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 4.21,
-            "cagr_pct": 0.35,
+            "days": 3016,
+            "cum_ret_pct": 3.93,
+            "cagr_pct": 0.32,
             "ann_vol_pct": 18.47,
-            "sharpe": 0.111,
+            "sharpe": 0.11,
             "max_dd_pct": -62.49
           }
         },
@@ -82723,29 +82723,29 @@
           "exposure_pct": 55.7,
           "trades": 48,
           "win_rate_pct": 37.5,
-          "ytd_2026_500_end": 481.76,
-          "ytd_2026_500_pnl": -18.24,
+          "ytd_2026_500_end": 480.44,
+          "ytd_2026_500_pnl": -19.56,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 19.53,
-            "cagr_pct": 1.5,
-            "ann_vol_pct": 17.37,
-            "sharpe": 0.173,
+            "days": 3016,
+            "cum_ret_pct": 19.2,
+            "cagr_pct": 1.48,
+            "ann_vol_pct": 17.36,
+            "sharpe": 0.172,
             "max_dd_pct": -57.49
           }
         },
         "3_Locked_GJR_6m_126d_Stop12": {
-          "exposure_pct": 56.5,
+          "exposure_pct": 56.6,
           "trades": 44,
           "win_rate_pct": 36.4,
-          "ytd_2026_500_end": 481.76,
-          "ytd_2026_500_pnl": -18.24,
+          "ytd_2026_500_end": 480.44,
+          "ytd_2026_500_pnl": -19.56,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 6.04,
-            "cagr_pct": 0.49,
-            "ann_vol_pct": 17.54,
-            "sharpe": 0.116,
+            "days": 3016,
+            "cum_ret_pct": 5.75,
+            "cagr_pct": 0.47,
+            "ann_vol_pct": 17.53,
+            "sharpe": 0.115,
             "max_dd_pct": -59.88
           }
         }
@@ -82754,25 +82754,25 @@
         "84": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 16/84)",
-          "days_held": 16,
+          "reason": "Trend + Calm Vol (Day 17/84)",
+          "days_held": 17,
           "max_hold": 84,
           "cooldown_left": 0,
           "entry_date": "2026-12-07",
           "entry_price_local": 357.88,
           "hard_stop_local": 314.9344,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 16.46,
+          "distance_to_stop_pct": 16.14,
           "trades_history": [
             {
               "entry_date": "2026-12-07",
               "exit_date": "OPEN",
-              "days_held": 16,
+              "days_held": 17,
               "entry_px_local": 357.88,
-              "exit_px_local": 366.76,
+              "exit_px_local": 365.75,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 2.38,
-              "pnl_500_usd": 11.89,
+              "net_ret_pct": 2.1,
+              "pnl_500_usd": 10.48,
               "is_open": true
             },
             {
@@ -83297,25 +83297,25 @@
         "126": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 16/126)",
-          "days_held": 16,
+          "reason": "Trend + Calm Vol (Day 17/126)",
+          "days_held": 17,
           "max_hold": 126,
           "cooldown_left": 0,
           "entry_date": "2026-12-07",
           "entry_price_local": 357.88,
           "hard_stop_local": 314.9344,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 16.46,
+          "distance_to_stop_pct": 16.14,
           "trades_history": [
             {
               "entry_date": "2026-12-07",
               "exit_date": "OPEN",
-              "days_held": 16,
+              "days_held": 17,
               "entry_px_local": 357.88,
-              "exit_px_local": 366.76,
+              "exit_px_local": 365.75,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 2.38,
-              "pnl_500_usd": 11.89,
+              "net_ret_pct": 2.1,
+              "pnl_500_usd": 10.48,
               "is_open": true
             },
             {
@@ -83796,32 +83796,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 314.8561,
-        "pct_vs_sma": 16.48,
-        "drift_short_pct": 30.1,
-        "drift_long_pct": 63.71,
+        "sma_struct": 314.966,
+        "pct_vs_sma": 16.12,
+        "drift_short_pct": 27.3,
+        "drift_long_pct": 63.94,
         "adf_p": 0.0,
-        "levene_p": 0.00517,
+        "levene_p": 0.00505,
         "mad_ratio": 1.49,
-        "vol_ratio": 0.749,
+        "vol_ratio": 0.731,
         "filter0_ok": true,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 19.1,
-        "gjr_vol_z": -0.862,
+        "gjr_ann_vol_pct": 18.59,
+        "gjr_vol_z": -0.981,
         "up_semi_pct": 14.53,
-        "dn_semi_pct": 10.75,
-        "hmm_p_bear": 0.019,
-        "bocpd_break_prob": 0.093,
+        "dn_semi_pct": 9.33,
+        "hmm_p_bear": 0.02,
+        "bocpd_break_prob": 0.091,
         "hurst_diag": {
-          "h_dfa2": 0.436,
-          "r2_dfa2": 0.9944,
-          "h_ksta": 0.611,
+          "h_dfa2": 0.439,
+          "r2_dfa2": 0.993,
+          "h_ksta": 0.499,
           "label": "Choppy / Mean-Rev"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -84576,10 +84575,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          198.1519,
           199.1767,
           199.3133,
           198.5911,
@@ -85334,10 +85333,10 @@
           360.89,
           363.28,
           365.36,
-          366.76
+          366.76,
+          365.75
         ],
         "sma_struct": [
-          176.4488,
           176.7206,
           176.999,
           177.2693,
@@ -86092,10 +86091,10 @@
           314.6114,
           314.687,
           314.7614,
-          314.8561
+          314.8561,
+          314.966
         ],
         "up_semi_pct": [
-          9.88,
           9.65,
           9.61,
           9.61,
@@ -86850,10 +86849,10 @@
           18.88,
           14.97,
           14.47,
+          14.53,
           14.53
         ],
         "dn_semi_pct": [
-          8.39,
           8.39,
           8.39,
           8.44,
@@ -87608,10 +87607,10 @@
           10.75,
           10.75,
           10.75,
-          10.75
+          10.75,
+          9.33
         ],
         "gjr_vol_z": [
-          -1.279,
           -1.391,
           -1.526,
           -1.598,
@@ -88366,7 +88365,8 @@
           -0.079,
           -0.42,
           -0.666,
-          -0.862
+          -0.862,
+          -0.981
         ],
         "pos_84": [
           1.0,
@@ -88445,7 +88445,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -89109,6 +89108,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -89198,7 +89198,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -89867,6 +89866,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -89893,27 +89893,27 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 1434,
+      "rows": 1435,
       "first_date": "2021-04-15",
-      "last_date": "2026-12-29",
-      "last_close_local": 493.94,
-      "last_close_usd": 493.94,
+      "last_date": "2026-12-30",
+      "last_close_local": 495.14,
+      "last_close_usd": 495.14,
       "insufficient_history": false,
       "wf_start": "2023-04-17",
-      "wf_end": "2026-12-29",
-      "wf_days": 930,
+      "wf_end": "2026-12-30",
+      "wf_days": 931,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 366.52,
-          "ytd_2026_500_pnl": -133.48,
+          "ytd_2026_500_end": 367.41,
+          "ytd_2026_500_pnl": -132.59,
           "full": {
-            "days": 930,
-            "cum_ret_pct": 2896.03,
-            "cagr_pct": 151.24,
-            "ann_vol_pct": 76.33,
+            "days": 931,
+            "cum_ret_pct": 2903.31,
+            "cagr_pct": 151.16,
+            "ann_vol_pct": 76.29,
             "sharpe": 1.578,
             "max_dd_pct": -68.85
           }
@@ -89922,45 +89922,45 @@
           "exposure_pct": 36.3,
           "trades": 11,
           "win_rate_pct": 36.4,
-          "ytd_2026_500_end": 309.76,
-          "ytd_2026_500_pnl": -190.24,
+          "ytd_2026_500_end": 309.45,
+          "ytd_2026_500_pnl": -190.55,
           "full": {
-            "days": 930,
-            "cum_ret_pct": 125.93,
-            "cagr_pct": 24.71,
-            "ann_vol_pct": 50.9,
-            "sharpe": 0.678,
-            "max_dd_pct": -75.51
+            "days": 931,
+            "cum_ret_pct": 125.7,
+            "cagr_pct": 24.65,
+            "ann_vol_pct": 50.87,
+            "sharpe": 0.677,
+            "max_dd_pct": -75.53
           }
         },
         "2_Locked_GJR_4m_84d_Stop12": {
           "exposure_pct": 32.8,
           "trades": 15,
           "win_rate_pct": 33.3,
-          "ytd_2026_500_end": 317.36,
-          "ytd_2026_500_pnl": -182.64,
+          "ytd_2026_500_end": 317.04,
+          "ytd_2026_500_pnl": -182.96,
           "full": {
-            "days": 930,
-            "cum_ret_pct": 97.18,
-            "cagr_pct": 20.2,
-            "ann_vol_pct": 46.8,
-            "sharpe": 0.614,
-            "max_dd_pct": -73.71
+            "days": 931,
+            "cum_ret_pct": 96.98,
+            "cagr_pct": 20.14,
+            "ann_vol_pct": 46.78,
+            "sharpe": 0.613,
+            "max_dd_pct": -73.74
           }
         },
         "3_Locked_GJR_6m_126d_Stop12": {
-          "exposure_pct": 33.4,
+          "exposure_pct": 33.3,
           "trades": 14,
           "win_rate_pct": 35.7,
-          "ytd_2026_500_end": 317.36,
-          "ytd_2026_500_pnl": -182.64,
+          "ytd_2026_500_end": 317.04,
+          "ytd_2026_500_pnl": -182.96,
           "full": {
-            "days": 930,
-            "cum_ret_pct": 129.88,
-            "cagr_pct": 25.3,
-            "ann_vol_pct": 47.46,
-            "sharpe": 0.699,
-            "max_dd_pct": -73.71
+            "days": 931,
+            "cum_ret_pct": 129.65,
+            "cagr_pct": 25.24,
+            "ann_vol_pct": 47.44,
+            "sharpe": 0.698,
+            "max_dd_pct": -73.74
           }
         }
       },
@@ -89974,10 +89974,21 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 434.6672,
+          "hard_stop_local": 435.7232,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
+            {
+              "entry_date": "2026-12-21",
+              "exit_date": "2026-12-29",
+              "days_held": 5,
+              "entry_px_local": 496.16,
+              "exit_px_local": 493.94,
+              "exit_reason": "126d Drift <= 0",
+              "net_ret_pct": -0.65,
+              "pnl_500_usd": -3.23,
+              "is_open": false
+            },
             {
               "entry_date": "2026-06-02",
               "exit_date": "2026-06-09",
@@ -90143,10 +90154,21 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 434.6672,
+          "hard_stop_local": 435.7232,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
+            {
+              "entry_date": "2026-12-21",
+              "exit_date": "2026-12-29",
+              "days_held": 5,
+              "entry_px_local": 496.16,
+              "exit_px_local": 493.94,
+              "exit_reason": "126d Drift <= 0",
+              "net_ret_pct": -0.65,
+              "pnl_500_usd": -3.23,
+              "is_open": false
+            },
             {
               "entry_date": "2026-06-02",
               "exit_date": "2026-06-09",
@@ -90295,32 +90317,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 404.5536,
-        "pct_vs_sma": 22.1,
-        "drift_short_pct": -4.13,
-        "drift_long_pct": 44.5,
+        "sma_struct": 404.7628,
+        "pct_vs_sma": 22.33,
+        "drift_short_pct": -12.3,
+        "drift_long_pct": 42.8,
         "adf_p": 0.0,
-        "levene_p": 0.95603,
-        "mad_ratio": 0.975,
-        "vol_ratio": 1.052,
+        "levene_p": 0.98877,
+        "mad_ratio": 0.956,
+        "vol_ratio": 1.042,
         "filter0_ok": false,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 60.74,
-        "gjr_vol_z": -1.338,
-        "up_semi_pct": 54.14,
+        "gjr_ann_vol_pct": 59.68,
+        "gjr_vol_z": -1.417,
+        "up_semi_pct": 53.51,
         "dn_semi_pct": 26.28,
-        "hmm_p_bear": 0.023,
-        "bocpd_break_prob": 0.058,
+        "hmm_p_bear": 0.019,
+        "bocpd_break_prob": 0.055,
         "hurst_diag": {
-          "h_dfa2": 0.528,
-          "r2_dfa2": 0.9841,
-          "h_ksta": 0.548,
+          "h_dfa2": 0.521,
+          "r2_dfa2": 0.9868,
+          "h_ksta": 0.562,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -91075,10 +91096,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          41.21,
           40.4,
           40.65,
           40.76,
@@ -91833,10 +91854,10 @@
           496.49,
           505.65,
           499.06,
-          493.94
+          493.94,
+          495.14
         ],
         "sma_struct": [
-          30.2289,
           30.3693,
           30.5105,
           30.6505,
@@ -92591,10 +92612,10 @@
           403.9076,
           404.1286,
           404.3772,
-          404.5536
+          404.5536,
+          404.7628
         ],
         "up_semi_pct": [
-          33.0,
           32.93,
           33.0,
           33.01,
@@ -93349,10 +93370,10 @@
           57.1,
           57.07,
           57.07,
-          54.14
+          54.14,
+          53.51
         ],
         "dn_semi_pct": [
-          25.6,
           26.5,
           26.49,
           24.98,
@@ -94107,10 +94128,10 @@
           25.71,
           25.71,
           26.04,
+          26.28,
           26.28
         ],
         "gjr_vol_z": [
-          -0.087,
           -0.268,
           -0.61,
           -0.858,
@@ -94865,7 +94886,8 @@
           -1.146,
           -1.229,
           -1.28,
-          -1.338
+          -1.338,
+          -1.417
         ],
         "pos_84": [
           0.0,
@@ -94912,7 +94934,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -95623,6 +95644,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0
         ],
         "pos_126": [
@@ -95670,7 +95692,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -96381,6 +96402,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0
         ]
       }
@@ -96392,28 +96414,28 @@
       "currency": "USD",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3519,
+      "rows": 3520,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-29",
-      "last_close_local": 380.47,
-      "last_close_usd": 380.47,
+      "last_date": "2026-12-30",
+      "last_close_local": 382.86,
+      "last_close_usd": 382.86,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-29",
-      "wf_days": 3015,
+      "wf_end": "2026-12-30",
+      "wf_days": 3016,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 575.29,
-          "ytd_2026_500_pnl": 75.29,
+          "ytd_2026_500_end": 578.9,
+          "ytd_2026_500_pnl": 78.9,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 257.37,
-            "cagr_pct": 11.23,
+            "days": 3016,
+            "cum_ret_pct": 259.61,
+            "cagr_pct": 11.29,
             "ann_vol_pct": 22.23,
-            "sharpe": 0.59,
+            "sharpe": 0.593,
             "max_dd_pct": -51.63
           }
         },
@@ -96421,14 +96443,14 @@
           "exposure_pct": 54.9,
           "trades": 31,
           "win_rate_pct": 41.9,
-          "ytd_2026_500_end": 485.72,
-          "ytd_2026_500_pnl": -14.28,
+          "ytd_2026_500_end": 488.77,
+          "ytd_2026_500_pnl": -11.23,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 46.13,
-            "cagr_pct": 3.22,
+            "days": 3016,
+            "cum_ret_pct": 47.05,
+            "cagr_pct": 3.27,
             "ann_vol_pct": 13.91,
-            "sharpe": 0.298,
+            "sharpe": 0.301,
             "max_dd_pct": -26.95
           }
         },
@@ -96436,14 +96458,14 @@
           "exposure_pct": 52.1,
           "trades": 39,
           "win_rate_pct": 48.7,
-          "ytd_2026_500_end": 478.48,
-          "ytd_2026_500_pnl": -21.52,
+          "ytd_2026_500_end": 481.49,
+          "ytd_2026_500_pnl": -18.51,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 45.77,
-            "cagr_pct": 3.2,
+            "days": 3016,
+            "cum_ret_pct": 46.69,
+            "cagr_pct": 3.25,
             "ann_vol_pct": 13.17,
-            "sharpe": 0.305,
+            "sharpe": 0.309,
             "max_dd_pct": -21.7
           }
         },
@@ -96451,14 +96473,14 @@
           "exposure_pct": 53.0,
           "trades": 34,
           "win_rate_pct": 41.2,
-          "ytd_2026_500_end": 485.72,
-          "ytd_2026_500_pnl": -14.28,
+          "ytd_2026_500_end": 488.77,
+          "ytd_2026_500_pnl": -11.23,
           "full": {
-            "days": 3015,
-            "cum_ret_pct": 37.95,
-            "cagr_pct": 2.73,
+            "days": 3016,
+            "cum_ret_pct": 38.82,
+            "cagr_pct": 2.78,
             "ann_vol_pct": 13.41,
-            "sharpe": 0.268,
+            "sharpe": 0.271,
             "max_dd_pct": -23.21
           }
         }
@@ -96467,25 +96489,25 @@
         "84": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 21/84)",
-          "days_held": 21,
+          "reason": "Trend + Calm Vol (Day 22/84)",
+          "days_held": 22,
           "max_hold": 84,
           "cooldown_left": 0,
           "entry_date": "2026-11-30",
           "entry_price_local": 363.08,
           "hard_stop_local": 319.5104,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 19.08,
+          "distance_to_stop_pct": 19.83,
           "trades_history": [
             {
               "entry_date": "2026-11-30",
               "exit_date": "OPEN",
-              "days_held": 21,
+              "days_held": 22,
               "entry_px_local": 363.08,
-              "exit_px_local": 380.47,
+              "exit_px_local": 382.86,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 4.68,
-              "pnl_500_usd": 23.42,
+              "net_ret_pct": 5.34,
+              "pnl_500_usd": 26.71,
               "is_open": true
             },
             {
@@ -96911,25 +96933,25 @@
         "126": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 21/126)",
-          "days_held": 21,
+          "reason": "Trend + Calm Vol (Day 22/126)",
+          "days_held": 22,
           "max_hold": 126,
           "cooldown_left": 0,
           "entry_date": "2026-11-30",
           "entry_price_local": 363.08,
           "hard_stop_local": 319.5104,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 19.08,
+          "distance_to_stop_pct": 19.83,
           "trades_history": [
             {
               "entry_date": "2026-11-30",
               "exit_date": "OPEN",
-              "days_held": 21,
+              "days_held": 22,
               "entry_px_local": 363.08,
-              "exit_px_local": 380.47,
+              "exit_px_local": 382.86,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 4.68,
-              "pnl_500_usd": 23.42,
+              "net_ret_pct": 5.34,
+              "pnl_500_usd": 26.71,
               "is_open": true
             },
             {
@@ -97300,32 +97322,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-29",
-        "sma_struct": 354.9624,
-        "pct_vs_sma": 7.19,
-        "drift_short_pct": 8.4,
-        "drift_long_pct": 48.67,
+        "sma_struct": 355.1292,
+        "pct_vs_sma": 7.81,
+        "drift_short_pct": 6.49,
+        "drift_long_pct": 49.11,
         "adf_p": 0.0,
-        "levene_p": 0.01711,
-        "mad_ratio": 1.328,
+        "levene_p": 0.01778,
+        "mad_ratio": 1.311,
         "vol_ratio": 0.909,
         "filter0_ok": true,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 19.92,
-        "gjr_vol_z": -0.969,
-        "up_semi_pct": 13.86,
+        "gjr_ann_vol_pct": 19.69,
+        "gjr_vol_z": -1.168,
+        "up_semi_pct": 14.03,
         "dn_semi_pct": 11.77,
-        "hmm_p_bear": 0.654,
-        "bocpd_break_prob": 0.082,
+        "hmm_p_bear": 0.636,
+        "bocpd_break_prob": 0.077,
         "hurst_diag": {
-          "h_dfa2": 0.39,
-          "r2_dfa2": 0.9863,
-          "h_ksta": 0.56,
+          "h_dfa2": 0.389,
+          "r2_dfa2": 0.9873,
+          "h_ksta": 0.587,
           "label": "Choppy / Mean-Rev"
         }
       },
       "chart": {
         "dates": [
-          "2023-12-22",
           "2023-12-26",
           "2023-12-27",
           "2023-12-28",
@@ -98080,10 +98101,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          239.7159,
           241.7065,
           242.8574,
           243.5273,
@@ -98838,10 +98859,10 @@
           379.17,
           381.32,
           380.61,
-          380.47
+          380.47,
+          382.86
         ],
         "sma_struct": [
-          211.6878,
           211.8728,
           212.0734,
           212.2726,
@@ -99596,10 +99617,10 @@
           354.4804,
           354.6421,
           354.7934,
-          354.9624
+          354.9624,
+          355.1292
         ],
         "up_semi_pct": [
-          8.96,
           9.38,
           9.53,
           9.58,
@@ -100354,10 +100375,10 @@
           16.81,
           16.52,
           14.17,
-          13.86
+          13.86,
+          14.03
         ],
         "dn_semi_pct": [
-          9.36,
           9.36,
           9.13,
           8.99,
@@ -101112,10 +101133,10 @@
           11.75,
           11.75,
           11.77,
+          11.77,
           11.77
         ],
         "gjr_vol_z": [
-          -0.576,
           -0.668,
           -0.797,
           -0.934,
@@ -101870,7 +101891,8 @@
           -0.398,
           -0.592,
           -0.774,
-          -0.969
+          -0.969,
+          -1.168
         ],
         "pos_84": [
           1.0,
@@ -101906,7 +101928,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -102608,6 +102629,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -102706,7 +102728,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -103366,6 +103387,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -103396,29 +103418,29 @@
       "name": "LDO.MI",
       "currency": "EUR",
       "fx_ok": true,
-      "usd_per_local": 1.062361,
-      "rows": 3551,
+      "usd_per_local": 1.059098,
+      "rows": 3552,
       "first_date": "2013-01-02",
-      "last_date": "2026-12-28",
-      "last_close_local": 62.34,
-      "last_close_usd": 66.2276,
+      "last_date": "2026-12-29",
+      "last_close_local": 62.8,
+      "last_close_usd": 66.5114,
       "insufficient_history": false,
       "wf_start": "2015-01-02",
-      "wf_end": "2026-12-28",
-      "wf_days": 3047,
+      "wf_end": "2026-12-29",
+      "wf_days": 3048,
       "strategies": {
         "0_Buy_Hold_504d": {
           "exposure_pct": 100.0,
           "trades": 1,
           "win_rate_pct": 100.0,
-          "ytd_2026_500_end": 641.73,
-          "ytd_2026_500_pnl": 141.73,
+          "ytd_2026_500_end": 646.46,
+          "ytd_2026_500_pnl": 146.46,
           "full": {
-            "days": 3047,
-            "cum_ret_pct": 811.1,
-            "cagr_pct": 20.05,
-            "ann_vol_pct": 37.23,
-            "sharpe": 0.678,
+            "days": 3048,
+            "cum_ret_pct": 817.82,
+            "cagr_pct": 20.12,
+            "ann_vol_pct": 37.22,
+            "sharpe": 0.68,
             "max_dd_pct": -73.16
           }
         },
@@ -103426,29 +103448,29 @@
           "exposure_pct": 45.1,
           "trades": 27,
           "win_rate_pct": 44.4,
-          "ytd_2026_500_end": 437.03,
-          "ytd_2026_500_pnl": -62.97,
+          "ytd_2026_500_end": 440.25,
+          "ytd_2026_500_pnl": -59.75,
           "full": {
-            "days": 3047,
-            "cum_ret_pct": 303.46,
-            "cagr_pct": 12.23,
+            "days": 3048,
+            "cum_ret_pct": 306.44,
+            "cagr_pct": 12.29,
             "ann_vol_pct": 23.17,
-            "sharpe": 0.614,
+            "sharpe": 0.616,
             "max_dd_pct": -39.7
           }
         },
         "2_Locked_GJR_4m_84d_Stop12": {
-          "exposure_pct": 43.3,
+          "exposure_pct": 43.4,
           "trades": 32,
           "win_rate_pct": 46.9,
-          "ytd_2026_500_end": 437.03,
-          "ytd_2026_500_pnl": -62.97,
+          "ytd_2026_500_end": 440.25,
+          "ytd_2026_500_pnl": -59.75,
           "full": {
-            "days": 3047,
-            "cum_ret_pct": 258.73,
-            "cagr_pct": 11.14,
-            "ann_vol_pct": 22.07,
-            "sharpe": 0.589,
+            "days": 3048,
+            "cum_ret_pct": 261.38,
+            "cagr_pct": 11.21,
+            "ann_vol_pct": 22.06,
+            "sharpe": 0.591,
             "max_dd_pct": -39.99
           }
         },
@@ -103456,14 +103478,14 @@
           "exposure_pct": 44.1,
           "trades": 27,
           "win_rate_pct": 48.1,
-          "ytd_2026_500_end": 437.03,
-          "ytd_2026_500_pnl": -62.97,
+          "ytd_2026_500_end": 440.25,
+          "ytd_2026_500_pnl": -59.75,
           "full": {
-            "days": 3047,
-            "cum_ret_pct": 268.79,
-            "cagr_pct": 11.4,
-            "ann_vol_pct": 22.62,
-            "sharpe": 0.59,
+            "days": 3048,
+            "cum_ret_pct": 271.51,
+            "cagr_pct": 11.46,
+            "ann_vol_pct": 22.61,
+            "sharpe": 0.593,
             "max_dd_pct": -43.6
           }
         }
@@ -103472,25 +103494,25 @@
         "84": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 13/84)",
-          "days_held": 13,
+          "reason": "Trend + Calm Vol (Day 14/84)",
+          "days_held": 14,
           "max_hold": 84,
           "cooldown_left": 0,
           "entry_date": "2026-12-08",
           "entry_price_local": 55.94,
           "hard_stop_local": 49.2272,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 26.64,
+          "distance_to_stop_pct": 27.57,
           "trades_history": [
             {
               "entry_date": "2026-12-08",
               "exit_date": "OPEN",
-              "days_held": 13,
+              "days_held": 14,
               "entry_px_local": 55.94,
-              "exit_px_local": 62.34,
+              "exit_px_local": 62.8,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 11.33,
-              "pnl_500_usd": 56.65,
+              "net_ret_pct": 12.15,
+              "pnl_500_usd": 60.75,
               "is_open": true
             },
             {
@@ -103839,25 +103861,25 @@
         "126": {
           "status": "BUY / HOLD FULL (1.0x)",
           "signal_mult": 1.0,
-          "reason": "Trend + Calm Vol (Day 13/126)",
-          "days_held": 13,
+          "reason": "Trend + Calm Vol (Day 14/126)",
+          "days_held": 14,
           "max_hold": 126,
           "cooldown_left": 0,
           "entry_date": "2026-12-08",
           "entry_price_local": 55.94,
           "hard_stop_local": 49.2272,
           "hard_stop_is_live_entry": true,
-          "distance_to_stop_pct": 26.64,
+          "distance_to_stop_pct": 27.57,
           "trades_history": [
             {
               "entry_date": "2026-12-08",
               "exit_date": "OPEN",
-              "days_held": 13,
+              "days_held": 14,
               "entry_px_local": 55.94,
-              "exit_px_local": 62.34,
+              "exit_px_local": 62.8,
               "exit_reason": "Active Campaign",
-              "net_ret_pct": 11.33,
-              "pnl_500_usd": 56.65,
+              "net_ret_pct": 12.15,
+              "pnl_500_usd": 60.75,
               "is_open": true
             },
             {
@@ -104151,32 +104173,31 @@
       },
       "diagnostics": {
         "weekly_gate_date": "2026-12-22",
-        "sma_struct": 52.6959,
-        "pct_vs_sma": 18.3,
-        "drift_short_pct": 27.85,
-        "drift_long_pct": 144.82,
+        "sma_struct": 52.6971,
+        "pct_vs_sma": 19.17,
+        "drift_short_pct": 20.91,
+        "drift_long_pct": 145.5,
         "adf_p": 0.0,
-        "levene_p": 0.16328,
-        "mad_ratio": 0.963,
-        "vol_ratio": 0.851,
+        "levene_p": 0.11542,
+        "mad_ratio": 0.961,
+        "vol_ratio": 0.856,
         "filter0_ok": true,
         "filter1_ok": true,
-        "gjr_ann_vol_pct": 33.78,
-        "gjr_vol_z": -1.052,
-        "up_semi_pct": 30.34,
+        "gjr_ann_vol_pct": 33.32,
+        "gjr_vol_z": -1.21,
+        "up_semi_pct": 28.03,
         "dn_semi_pct": 9.74,
-        "hmm_p_bear": 0.877,
-        "bocpd_break_prob": 0.104,
+        "hmm_p_bear": 0.911,
+        "bocpd_break_prob": 0.069,
         "hurst_diag": {
-          "h_dfa2": 0.534,
-          "r2_dfa2": 0.9947,
-          "h_ksta": 0.567,
+          "h_dfa2": 0.54,
+          "r2_dfa2": 0.9916,
+          "h_ksta": 0.491,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2024-01-03",
           "2024-01-04",
           "2024-01-05",
           "2024-01-08",
@@ -104931,10 +104952,10 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-28"
+          "2026-12-28",
+          "2026-12-29"
         ],
         "closes": [
-          14.9035,
           15.7574,
           15.6368,
           15.796,
@@ -105689,10 +105710,10 @@
           59.62,
           60.49,
           61.29,
-          62.34
+          62.34,
+          62.8
         ],
         "sma_struct": [
-          12.0468,
           12.0739,
           12.0996,
           12.1259,
@@ -106447,10 +106468,10 @@
           52.7226,
           52.7095,
           52.6993,
-          52.6959
+          52.6959,
+          52.6971
         ],
         "up_semi_pct": [
-          21.53,
           28.18,
           28.18,
           28.4,
@@ -107205,10 +107226,10 @@
           29.8,
           29.83,
           29.77,
-          30.34
+          30.34,
+          28.03
         ],
         "dn_semi_pct": [
-          12.61,
           12.61,
           11.88,
           10.5,
@@ -107963,10 +107984,10 @@
           9.88,
           9.88,
           9.88,
+          9.74,
           9.74
         ],
         "gjr_vol_z": [
-          -0.941,
           -0.052,
           -0.155,
           -0.305,
@@ -108721,7 +108742,8 @@
           -0.74,
           -0.855,
           -0.979,
-          -1.052
+          -1.052,
+          -1.21
         ],
         "pos_84": [
           1.0,
@@ -108748,7 +108770,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -109467,6 +109488,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -109501,7 +109523,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -110225,6 +110246,7 @@
           0.0,
           0.0,
           0.0,
+          1.0,
           1.0,
           1.0,
           1.0,
@@ -110250,27 +110272,27 @@
       "currency": "USDT",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3422,
+      "rows": 3423,
       "first_date": "2017-08-17",
-      "last_date": "2026-12-29",
-      "last_close_local": 48074.98,
-      "last_close_usd": 48074.98,
+      "last_date": "2026-12-30",
+      "last_close_local": 49999.98,
+      "last_close_usd": 49999.98,
       "insufficient_history": false,
       "metrics": {
         "latest_signal_pos": 0.0,
         "trades": 76,
         "win_rate_pct": 43.4,
         "common_2022_2026": {
-          "days": 1659,
+          "days": 1660,
           "cum_ret_pct": 108.67,
-          "cagr_pct": 17.57,
-          "ann_vol_pct": 25.39,
+          "cagr_pct": 17.56,
+          "ann_vol_pct": 25.38,
           "sharpe": 0.763,
           "max_dd_pct": -25.14
         },
         "ytd_2026_500_end": 500.0,
         "ytd_2026_500_pnl": 0.0,
-        "bh_ytd_2026_500_pnl": -225.75
+        "bh_ytd_2026_500_pnl": -214.77
       },
       "live": {
         "90": {
@@ -110282,7 +110304,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 42305.9824,
+          "hard_stop_local": 43999.9824,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -111126,26 +111148,25 @@
         }
       },
       "diagnostics": {
-        "sma_struct": 69830.74519999999,
-        "pct_vs_sma": -31.15,
-        "drift_short_pct": -42.51,
-        "drift_long_pct": -44.89,
-        "gjr_ann_vol_pct": 54.66,
-        "gjr_vol_z": 0.528,
-        "up_semi_pct": 46.99,
-        "dn_semi_pct": 75.96,
-        "hmm_p_bear": 0.129,
-        "bocpd_break_prob": 0.078,
+        "sma_struct": 69740.2784,
+        "pct_vs_sma": -28.31,
+        "drift_short_pct": -41.09,
+        "drift_long_pct": -43.49,
+        "gjr_ann_vol_pct": 53.78,
+        "gjr_vol_z": 0.467,
+        "up_semi_pct": 48.95,
+        "dn_semi_pct": 75.93,
+        "hmm_p_bear": 0.214,
+        "bocpd_break_prob": 0.073,
         "hurst_diag": {
-          "h_dfa2": 0.584,
-          "r2_dfa2": 0.9922,
-          "h_ksta": 0.524,
-          "label": "Neutral / Mixed"
+          "h_dfa2": 0.575,
+          "r2_dfa2": 0.9923,
+          "h_ksta": 0.613,
+          "label": "Smooth Trend"
         }
       },
       "chart": {
         "dates": [
-          "2024-12-04",
           "2024-12-05",
           "2024-12-06",
           "2024-12-07",
@@ -111900,10 +111921,10 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          98587.32,
           96945.63,
           99740.84,
           99831.99,
@@ -112658,10 +112679,10 @@
           49345.75,
           49282.2,
           49024.35,
-          48074.98
+          48074.98,
+          49999.98
         ],
         "sma_struct": [
-          68126.23599999999,
           68394.44273333333,
           68672.38166666667,
           68953.08926666668,
@@ -113416,10 +113437,10 @@
           70124.81193333335,
           70021.49313333332,
           69929.0696,
-          69830.74519999999
+          69830.74519999999,
+          69740.2784
         ],
         "up_semi_pct": [
-          58.19,
           57.67,
           50.33,
           50.31,
@@ -114174,10 +114195,10 @@
           47.14,
           47.14,
           47.14,
-          46.99
+          46.99,
+          48.95
         ],
         "dn_semi_pct": [
-          23.54,
           24.26,
           24.26,
           24.26,
@@ -114932,10 +114953,10 @@
           75.8,
           75.7,
           75.66,
-          75.96
+          75.96,
+          75.93
         ],
         "gjr_vol_z": [
-          -0.519,
           -0.428,
           -0.346,
           -1.09,
@@ -115690,7 +115711,8 @@
           0.883,
           0.721,
           0.572,
-          0.528
+          0.528,
+          0.467
         ],
         "pos_90": [
           1.0,
@@ -115707,7 +115729,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           1.0,
           1.0,
@@ -116003,6 +116024,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -116459,27 +116481,27 @@
       "currency": "USDT",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3422,
+      "rows": 3423,
       "first_date": "2017-08-17",
-      "last_date": "2026-12-29",
-      "last_close_local": 1537.75,
-      "last_close_usd": 1537.75,
+      "last_date": "2026-12-30",
+      "last_close_local": 1596.18,
+      "last_close_usd": 1596.18,
       "insufficient_history": false,
       "metrics": {
         "latest_signal_pos": 0.0,
         "trades": 54,
         "win_rate_pct": 37.0,
         "common_2022_2026": {
-          "days": 1659,
+          "days": 1660,
           "cum_ret_pct": 74.95,
-          "cagr_pct": 13.1,
-          "ann_vol_pct": 27.99,
+          "cagr_pct": 13.09,
+          "ann_vol_pct": 27.98,
           "sharpe": 0.578,
           "max_dd_pct": -27.34
         },
         "ytd_2026_500_end": 500.0,
         "ytd_2026_500_pnl": 0.0,
-        "bh_ytd_2026_500_pnl": -241.26
+        "bh_ytd_2026_500_pnl": -231.43
       },
       "live": {
         "90": {
@@ -116491,7 +116513,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 1353.22,
+          "hard_stop_local": 1404.6384,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -117093,26 +117115,25 @@
         }
       },
       "diagnostics": {
-        "sma_struct": 2120.797266666667,
-        "pct_vs_sma": -27.49,
-        "drift_short_pct": -42.75,
-        "drift_long_pct": -47.66,
-        "gjr_ann_vol_pct": 64.34,
-        "gjr_vol_z": -0.595,
-        "up_semi_pct": 46.65,
+        "sma_struct": 2118.8694,
+        "pct_vs_sma": -24.67,
+        "drift_short_pct": -41.02,
+        "drift_long_pct": -46.32,
+        "gjr_ann_vol_pct": 66.3,
+        "gjr_vol_z": -0.419,
+        "up_semi_pct": 48.39,
         "dn_semi_pct": 60.08,
-        "hmm_p_bear": 0.034,
-        "bocpd_break_prob": 0.076,
+        "hmm_p_bear": 0.059,
+        "bocpd_break_prob": 0.068,
         "hurst_diag": {
-          "h_dfa2": 0.479,
-          "r2_dfa2": 0.9847,
-          "h_ksta": 0.505,
+          "h_dfa2": 0.476,
+          "r2_dfa2": 0.9894,
+          "h_ksta": 0.522,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2024-12-04",
           "2024-12-05",
           "2024-12-06",
           "2024-12-07",
@@ -117867,10 +117888,10 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          3837.8,
           3785.2,
           3998.87,
           3996.22,
@@ -118625,10 +118646,10 @@
           1579.52,
           1578.97,
           1574.69,
-          1537.75
+          1537.75,
+          1596.18
         ],
         "sma_struct": [
-          2809.4763333333335,
           2814.5842666666667,
           2820.7990666666665,
           2826.766866666667,
@@ -119383,10 +119404,10 @@
           2127.0268666666666,
           2124.7646,
           2122.8452,
-          2120.797266666667
+          2120.797266666667,
+          2118.8694
         ],
         "up_semi_pct": [
-          76.89,
           76.81,
           67.94,
           64.43,
@@ -120141,10 +120162,10 @@
           46.69,
           46.69,
           46.69,
-          46.65
+          46.65,
+          48.39
         ],
         "dn_semi_pct": [
-          28.45,
           28.85,
           28.85,
           28.85,
@@ -120899,10 +120920,10 @@
           59.85,
           59.58,
           59.5,
+          60.08,
           60.08
         ],
         "gjr_vol_z": [
-          0.832,
           0.418,
           0.743,
           0.124,
@@ -121657,7 +121678,8 @@
           -0.555,
           -0.756,
           -0.904,
-          -0.595
+          -0.595,
+          -0.419
         ],
         "pos_90": [
           1.0,
@@ -121674,7 +121696,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           1.0,
           0.0,
@@ -121994,6 +122015,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -122426,27 +122448,27 @@
       "currency": "USDT",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 2314,
+      "rows": 2315,
       "first_date": "2020-08-29",
-      "last_date": "2026-12-29",
-      "last_close_local": 11.6,
-      "last_close_usd": 11.6,
+      "last_date": "2026-12-30",
+      "last_close_local": 12.07,
+      "last_close_usd": 12.07,
       "insufficient_history": false,
       "metrics": {
         "latest_signal_pos": 0.0,
         "trades": 29,
         "win_rate_pct": 37.9,
         "common_2022_2026": {
-          "days": 1659,
+          "days": 1660,
           "cum_ret_pct": 151.78,
-          "cagr_pct": 22.53,
-          "ann_vol_pct": 47.62,
+          "cagr_pct": 22.51,
+          "ann_vol_pct": 47.61,
           "sharpe": 0.64,
           "max_dd_pct": -66.32
         },
         "ytd_2026_500_end": 436.83,
         "ytd_2026_500_pnl": -63.17,
-        "bh_ytd_2026_500_pnl": -210.72
+        "bh_ytd_2026_500_pnl": -199.0
       },
       "live": {
         "90": {
@@ -122458,7 +122480,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 10.208,
+          "hard_stop_local": 10.6216,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -122785,26 +122807,25 @@
         }
       },
       "diagnostics": {
-        "sma_struct": 15.631999999999998,
-        "pct_vs_sma": -25.79,
-        "drift_short_pct": -45.28,
-        "drift_long_pct": -41.97,
-        "gjr_ann_vol_pct": 77.01,
-        "gjr_vol_z": -1.851,
-        "up_semi_pct": 32.62,
-        "dn_semi_pct": 56.35,
-        "hmm_p_bear": 0.009,
-        "bocpd_break_prob": 0.059,
+        "sma_struct": 15.622866666666665,
+        "pct_vs_sma": -22.74,
+        "drift_short_pct": -41.49,
+        "drift_long_pct": -39.98,
+        "gjr_ann_vol_pct": 81.32,
+        "gjr_vol_z": -1.488,
+        "up_semi_pct": 35.44,
+        "dn_semi_pct": 56.23,
+        "hmm_p_bear": 0.016,
+        "bocpd_break_prob": 0.07,
         "hurst_diag": {
-          "h_dfa2": 0.473,
-          "r2_dfa2": 0.9792,
-          "h_ksta": 0.471,
-          "label": "Neutral / Mixed"
+          "h_dfa2": 0.467,
+          "r2_dfa2": 0.9826,
+          "h_ksta": 0.503,
+          "label": "Choppy / Mean-Rev"
         }
       },
       "chart": {
         "dates": [
-          "2024-12-04",
           "2024-12-05",
           "2024-12-06",
           "2024-12-07",
@@ -123559,10 +123580,10 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          90.65,
           88.97,
           94.56,
           93.34,
@@ -124317,10 +124338,10 @@
           12.21,
           12.01,
           11.79,
-          11.6
+          11.6,
+          12.07
         ],
         "sma_struct": [
-          66.13806666666666,
           66.23559999999999,
           66.36933333333333,
           66.49546666666666,
@@ -125075,10 +125096,10 @@
           15.666666666666666,
           15.6564,
           15.644466666666666,
-          15.631999999999998
+          15.631999999999998,
+          15.622866666666665
         ],
         "up_semi_pct": [
-          161.02,
           160.08,
           156.98,
           156.98,
@@ -125833,10 +125854,10 @@
           32.97,
           32.97,
           32.97,
-          32.62
+          32.62,
+          35.44
         ],
         "dn_semi_pct": [
-          70.41,
           70.71,
           70.71,
           63.6,
@@ -126591,10 +126612,10 @@
           56.92,
           57.02,
           56.07,
-          56.35
+          56.35,
+          56.23
         ],
         "gjr_vol_z": [
-          0.288,
           0.072,
           0.219,
           0.009,
@@ -127349,10 +127370,10 @@
           -1.717,
           -1.778,
           -1.811,
-          -1.851
+          -1.851,
+          -1.488
         ],
         "pos_90": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -128107,6 +128128,7 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       }
@@ -128118,27 +128140,27 @@
       "currency": "USDT",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3341,
+      "rows": 3342,
       "first_date": "2017-11-06",
-      "last_date": "2026-12-29",
-      "last_close_local": 457.0,
-      "last_close_usd": 457.0,
+      "last_date": "2026-12-30",
+      "last_close_local": 463.7,
+      "last_close_usd": 463.7,
       "insufficient_history": false,
       "metrics": {
         "latest_signal_pos": 0.0,
         "trades": 63,
         "win_rate_pct": 36.5,
         "common_2022_2026": {
-          "days": 1659,
+          "days": 1660,
           "cum_ret_pct": 103.94,
-          "cagr_pct": 16.98,
-          "ann_vol_pct": 26.63,
-          "sharpe": 0.72,
+          "cagr_pct": 16.96,
+          "ann_vol_pct": 26.62,
+          "sharpe": 0.719,
           "max_dd_pct": -38.55
         },
         "ytd_2026_500_end": 500.0,
         "ytd_2026_500_pnl": 0.0,
-        "bh_ytd_2026_500_pnl": -235.62
+        "bh_ytd_2026_500_pnl": -231.75
       },
       "live": {
         "90": {
@@ -128150,7 +128172,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 402.16,
+          "hard_stop_local": 408.056,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -128851,26 +128873,25 @@
         }
       },
       "diagnostics": {
-        "sma_struct": 643.1315333333333,
-        "pct_vs_sma": -28.94,
-        "drift_short_pct": -40.59,
-        "drift_long_pct": -46.39,
-        "gjr_ann_vol_pct": 43.76,
-        "gjr_vol_z": -0.421,
-        "up_semi_pct": 35.79,
+        "sma_struct": 642.2998,
+        "pct_vs_sma": -27.81,
+        "drift_short_pct": -39.92,
+        "drift_long_pct": -46.18,
+        "gjr_ann_vol_pct": 43.3,
+        "gjr_vol_z": -0.465,
+        "up_semi_pct": 36.15,
         "dn_semi_pct": 73.87,
-        "hmm_p_bear": 0.016,
-        "bocpd_break_prob": 0.06,
+        "hmm_p_bear": 0.014,
+        "bocpd_break_prob": 0.053,
         "hurst_diag": {
-          "h_dfa2": 0.461,
-          "r2_dfa2": 0.979,
-          "h_ksta": 0.559,
+          "h_dfa2": 0.467,
+          "r2_dfa2": 0.9828,
+          "h_ksta": 0.629,
           "label": "Choppy / Mean-Rev"
         }
       },
       "chart": {
         "dates": [
-          "2024-12-04",
           "2024-12-05",
           "2024-12-06",
           "2024-12-07",
@@ -129625,10 +129646,10 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          739.53,
           717.1,
           730.22,
           749.72,
@@ -130383,10 +130404,10 @@
           467.2,
           464.3,
           462.9,
-          457.0
+          457.0,
+          463.7
         ],
         "sma_struct": [
-          573.0507333333334,
           574.4274,
           575.8495333333333,
           577.3496666666666,
@@ -131141,10 +131162,10 @@
           645.5977333333334,
           644.7464666666667,
           643.9190666666667,
-          643.1315333333333
+          643.1315333333333,
+          642.2998
         ],
         "up_semi_pct": [
-          58.31,
           57.92,
           55.57,
           56.21,
@@ -131899,10 +131920,10 @@
           35.84,
           35.84,
           35.84,
-          35.79
+          35.79,
+          36.15
         ],
         "dn_semi_pct": [
-          27.16,
           29.21,
           29.21,
           29.21,
@@ -132657,10 +132678,10 @@
           73.71,
           73.74,
           73.73,
+          73.87,
           73.87
         ],
         "gjr_vol_z": [
-          2.257,
           1.674,
           1.044,
           0.671,
@@ -133415,11 +133436,11 @@
           0.049,
           -0.145,
           -0.332,
-          -0.421
+          -0.421,
+          -0.465
         ],
         "pos_90": [
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -133768,6 +133789,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -134184,27 +134206,27 @@
       "currency": "USDT",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 3162,
+      "rows": 3163,
       "first_date": "2018-05-04",
-      "last_date": "2026-12-29",
-      "last_close_local": 0.7503,
-      "last_close_usd": 0.7503,
+      "last_date": "2026-12-30",
+      "last_close_local": 0.7571,
+      "last_close_usd": 0.7571,
       "insufficient_history": false,
       "metrics": {
         "latest_signal_pos": 0.0,
         "trades": 75,
         "win_rate_pct": 38.7,
         "common_2022_2026": {
-          "days": 1659,
+          "days": 1660,
           "cum_ret_pct": -9.3,
-          "cagr_pct": -2.13,
-          "ann_vol_pct": 31.44,
+          "cagr_pct": -2.12,
+          "ann_vol_pct": 31.43,
           "sharpe": 0.086,
           "max_dd_pct": -74.83
         },
         "ytd_2026_500_end": 500.0,
         "ytd_2026_500_pnl": 0.0,
-        "bh_ytd_2026_500_pnl": -296.37
+        "bh_ytd_2026_500_pnl": -294.52
       },
       "live": {
         "90": {
@@ -134216,7 +134238,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 0.660264,
+          "hard_stop_local": 0.666248,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -135049,26 +135071,25 @@
         }
       },
       "diagnostics": {
-        "sma_struct": 1.1631226666666667,
-        "pct_vs_sma": -35.49,
-        "drift_short_pct": -49.64,
-        "drift_long_pct": -59.46,
-        "gjr_ann_vol_pct": 68.12,
-        "gjr_vol_z": -0.348,
-        "up_semi_pct": 33.45,
+        "sma_struct": 1.160924,
+        "pct_vs_sma": -34.78,
+        "drift_short_pct": -49.32,
+        "drift_long_pct": -59.68,
+        "gjr_ann_vol_pct": 65.63,
+        "gjr_vol_z": -0.511,
+        "up_semi_pct": 33.57,
         "dn_semi_pct": 67.26,
-        "hmm_p_bear": 0.961,
-        "bocpd_break_prob": 0.098,
+        "hmm_p_bear": 0.968,
+        "bocpd_break_prob": 0.072,
         "hurst_diag": {
-          "h_dfa2": 0.517,
-          "r2_dfa2": 0.9946,
-          "h_ksta": 0.589,
+          "h_dfa2": 0.519,
+          "r2_dfa2": 0.9977,
+          "h_ksta": 0.581,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2024-12-04",
           "2024-12-05",
           "2024-12-06",
           "2024-12-07",
@@ -135823,10 +135844,10 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          2.3574,
           2.2446,
           2.4257,
           2.6099,
@@ -136581,10 +136602,10 @@
           0.8047,
           0.7895,
           0.7732,
-          0.7503
+          0.7503,
+          0.7571
         ],
         "sma_struct": [
-          0.6968366666666667,
           0.7089233333333333,
           0.7221906666666666,
           0.7366646666666667,
@@ -137339,10 +137360,10 @@
           1.1690706666666666,
           1.1671146666666667,
           1.16519,
-          1.1631226666666667
+          1.1631226666666667,
+          1.160924
         ],
         "up_semi_pct": [
-          173.46,
           173.31,
           174.44,
           176.08,
@@ -138097,10 +138118,10 @@
           33.5,
           33.45,
           33.45,
-          33.45
+          33.45,
+          33.57
         ],
         "dn_semi_pct": [
-          43.96,
           47.17,
           47.17,
           47.17,
@@ -138855,10 +138876,10 @@
           65.79,
           66.12,
           66.44,
+          67.26,
           67.26
         ],
         "gjr_vol_z": [
-          2.569,
           1.86,
           1.936,
           1.891,
@@ -139613,7 +139634,8 @@
           -0.431,
           -0.486,
           -0.502,
-          -0.348
+          -0.348,
+          -0.511
         ],
         "pos_90": [
           1.0,
@@ -139625,7 +139647,6 @@
           1.0,
           1.0,
           1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
@@ -139912,6 +139933,7 @@
           0.0,
           0.0,
           0.65,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -140382,27 +140404,27 @@
       "currency": "USDT",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 2332,
+      "rows": 2333,
       "first_date": "2020-08-11",
-      "last_date": "2026-12-29",
-      "last_close_local": 59.35,
-      "last_close_usd": 59.35,
+      "last_date": "2026-12-30",
+      "last_close_local": 60.4,
+      "last_close_usd": 60.4,
       "insufficient_history": false,
       "metrics": {
         "latest_signal_pos": 0.0,
         "trades": 26,
         "win_rate_pct": 30.8,
         "common_2022_2026": {
-          "days": 1659,
+          "days": 1660,
           "cum_ret_pct": 252.42,
-          "cagr_pct": 31.94,
-          "ann_vol_pct": 42.66,
-          "sharpe": 0.859,
+          "cagr_pct": 31.91,
+          "ann_vol_pct": 42.64,
+          "sharpe": 0.858,
           "max_dd_pct": -44.04
         },
         "ytd_2026_500_end": 500.0,
         "ytd_2026_500_pnl": 0.0,
-        "bh_ytd_2026_500_pnl": -261.93
+        "bh_ytd_2026_500_pnl": -257.72
       },
       "live": {
         "90": {
@@ -140414,7 +140436,7 @@
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 52.228,
+          "hard_stop_local": 53.152,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -140708,26 +140730,25 @@
         }
       },
       "diagnostics": {
-        "sma_struct": 88.23100000000001,
-        "pct_vs_sma": -32.73,
-        "drift_short_pct": -49.75,
-        "drift_long_pct": -51.86,
-        "gjr_ann_vol_pct": 59.91,
-        "gjr_vol_z": -1.163,
-        "up_semi_pct": 42.64,
+        "sma_struct": 88.1428,
+        "pct_vs_sma": -31.47,
+        "drift_short_pct": -48.99,
+        "drift_long_pct": -51.68,
+        "gjr_ann_vol_pct": 58.71,
+        "gjr_vol_z": -1.278,
+        "up_semi_pct": 42.7,
         "dn_semi_pct": 72.11,
-        "hmm_p_bear": 0.009,
-        "bocpd_break_prob": 0.056,
+        "hmm_p_bear": 0.008,
+        "bocpd_break_prob": 0.053,
         "hurst_diag": {
-          "h_dfa2": 0.571,
-          "r2_dfa2": 0.9907,
-          "h_ksta": 0.568,
+          "h_dfa2": 0.558,
+          "r2_dfa2": 0.9944,
+          "h_ksta": 0.639,
           "label": "Smooth Trend"
         }
       },
       "chart": {
         "dates": [
-          "2024-12-04",
           "2024-12-05",
           "2024-12-06",
           "2024-12-07",
@@ -141482,10 +141503,10 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          229.15,
           235.84,
           236.87,
           238.14,
@@ -142240,10 +142261,10 @@
           59.98,
           59.79,
           60.12,
-          59.35
+          59.35,
+          60.4
         ],
         "sma_struct": [
-          166.3588,
           166.999,
           167.63533333333334,
           168.2764,
@@ -142998,10 +143019,10 @@
           88.49813333333334,
           88.4,
           88.315,
-          88.23100000000001
+          88.23100000000001,
+          88.1428
         ],
         "up_semi_pct": [
-          75.48,
           73.83,
           62.41,
           59.85,
@@ -143756,10 +143777,10 @@
           42.92,
           42.81,
           42.85,
-          42.64
+          42.64,
+          42.7
         ],
         "dn_semi_pct": [
-          40.0,
           40.0,
           40.0,
           40.0,
@@ -144514,10 +144535,10 @@
           72.17,
           72.18,
           71.97,
+          72.11,
           72.11
         ],
         "gjr_vol_z": [
-          -0.916,
           -0.973,
           -1.268,
           -1.469,
@@ -145272,7 +145293,8 @@
           -0.639,
           -0.858,
           -1.054,
-          -1.163
+          -1.163,
+          -1.278
         ],
         "pos_90": [
           0.0,
@@ -145319,7 +145341,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           1.0,
           1.0,
@@ -145609,6 +145630,7 @@
           1.0,
           1.0,
           1.0,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -146041,39 +146063,39 @@
       "currency": "USDT",
       "fx_ok": true,
       "usd_per_local": 1.0,
-      "rows": 1335,
+      "rows": 1336,
       "first_date": "2023-05-05",
-      "last_date": "2026-12-29",
-      "last_close_local": 3.77e-06,
-      "last_close_usd": 3.77e-06,
+      "last_date": "2026-12-30",
+      "last_close_local": 3.98e-06,
+      "last_close_usd": 3.98e-06,
       "insufficient_history": false,
       "metrics": {
         "latest_signal_pos": 0.0,
         "trades": 4,
         "win_rate_pct": 75.0,
         "common_2022_2026": {
-          "days": 970,
+          "days": 971,
           "cum_ret_pct": 68.25,
-          "cagr_pct": 21.62,
-          "ann_vol_pct": 20.72,
-          "sharpe": 1.041,
+          "cagr_pct": 21.6,
+          "ann_vol_pct": 20.71,
+          "sharpe": 1.04,
           "max_dd_pct": -12.35
         },
         "ytd_2026_500_end": 500.0,
         "ytd_2026_500_pnl": 0.0,
-        "bh_ytd_2026_500_pnl": -32.26
+        "bh_ytd_2026_500_pnl": -6.2
       },
       "live": {
         "90": {
           "status": "STAY IN CASH (0x)",
           "signal_mult": 0.0,
-          "reason": "Below SMA150",
+          "reason": "90d Drift <= 0",
           "days_held": 0,
           "max_hold": 90,
           "cooldown_left": 0,
           "entry_date": null,
           "entry_price_local": null,
-          "hard_stop_local": 3.3176e-06,
+          "hard_stop_local": 3.5024e-06,
           "hard_stop_is_live_entry": false,
           "distance_to_stop_pct": 13.64,
           "trades_history": [
@@ -146125,26 +146147,25 @@
         }
       },
       "diagnostics": {
-        "sma_struct": 3.836e-06,
-        "pct_vs_sma": -1.72,
-        "drift_short_pct": -11.92,
-        "drift_long_pct": -7.6,
-        "gjr_ann_vol_pct": 99.99,
-        "gjr_vol_z": -0.997,
-        "up_semi_pct": 71.23,
+        "sma_struct": 3.843133333333334e-06,
+        "pct_vs_sma": 3.56,
+        "drift_short_pct": -10.16,
+        "drift_long_pct": -3.86,
+        "gjr_ann_vol_pct": 116.48,
+        "gjr_vol_z": 0.102,
+        "up_semi_pct": 72.74,
         "dn_semi_pct": 67.33,
-        "hmm_p_bear": 0.078,
-        "bocpd_break_prob": 0.05,
+        "hmm_p_bear": 0.117,
+        "bocpd_break_prob": 0.069,
         "hurst_diag": {
-          "h_dfa2": 0.502,
-          "r2_dfa2": 0.9821,
-          "h_ksta": 0.588,
+          "h_dfa2": 0.499,
+          "r2_dfa2": 0.9841,
+          "h_ksta": 0.639,
           "label": "Neutral / Mixed"
         }
       },
       "chart": {
         "dates": [
-          "2024-12-04",
           "2024-12-05",
           "2024-12-06",
           "2024-12-07",
@@ -146899,10 +146920,10 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
-          2.179e-05,
           2.118e-05,
           2.155e-05,
           2.489e-05,
@@ -147657,10 +147678,10 @@
           3.85e-06,
           3.76e-06,
           3.76e-06,
-          3.77e-06
+          3.77e-06,
+          3.98e-06
         ],
         "sma_struct": [
-          1.0909400000000001e-05,
           1.0989599999999999e-05,
           1.1072733333333333e-05,
           1.1177266666666667e-05,
@@ -148415,10 +148436,10 @@
           3.815933333333334e-06,
           3.8226000000000005e-06,
           3.829333333333333e-06,
-          3.836e-06
+          3.836e-06,
+          3.843133333333334e-06
         ],
         "up_semi_pct": [
-          176.03,
           173.93,
           166.59,
           170.07,
@@ -149173,10 +149194,10 @@
           72.15,
           71.81,
           71.81,
-          71.23
+          71.23,
+          72.74
         ],
         "dn_semi_pct": [
-          57.43,
           58.27,
           58.27,
           58.27,
@@ -149931,10 +149952,10 @@
           68.98,
           69.47,
           67.33,
+          67.33,
           67.33
         ],
         "gjr_vol_z": [
-          -0.175,
           -0.395,
           -0.564,
           0.535,
@@ -150689,7 +150710,8 @@
           -0.98,
           -0.937,
           -0.996,
-          -0.997
+          -0.997,
+          0.102
         ],
         "pos_90": [
           0.0,
@@ -150847,10 +150869,10 @@
           0.0,
           0.0,
           0.0,
+          1.0,
+          1.0,
+          1.0,
           0.0,
-          1.0,
-          1.0,
-          1.0,
           0.0,
           0.0,
           0.0,
